@@ -1,6 +1,6 @@
 ---
 # Display name
-title: 吳健雄
+#title: 吳健雄
 
 # Name pronunciation (optional)
 name_pronunciation: Chien Shiung Wu
@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Chief Scientist
+role: Reseacher | AI Engineer
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -41,10 +41,10 @@ profiles:
     url: https://github.com/gcushen
   - icon: brands/linkedin
     url: https://www.linkedin.com/
-  - icon: academicons/google-scholar
-    url: https://scholar.google.com/
-  - icon: academicons/orcid
-    url: https://orcid.org/
+  # - icon: academicons/google-scholar
+  #   url: https://scholar.google.com/
+  # - icon: academicons/orcid
+  #   url: https://orcid.org/
 
 interests:
   - Artificial Intelligence
@@ -66,7 +66,7 @@ education:
     date_start: 2016-01-01
     date_end: 2020-12-31
     summary: |
-      GPA: 3.8/4.0
+      GPA: 3.78/4.0
 
       Courses included:
       - lorem ipsum dolor sit amet, consectetur adipiscing elit
