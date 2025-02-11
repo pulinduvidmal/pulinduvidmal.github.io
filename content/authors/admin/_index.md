@@ -3,11 +3,11 @@
 #title: 吳健雄
 
 # Name pronunciation (optional)
-name_pronunciation: Chien Shiung Wu
+# name_pronunciation: Chien Shiung Wu
 
 # Full name (for SEO)
-first_name: Shiung Wu
-last_name: Chien
+first_name: Pulindu
+last_name: Vidmal
 
 # Status emoji
 status:
@@ -24,8 +24,8 @@ role: Reseacher | AI Engineer
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: OpenAI
-    url: https://openai.com/
+  - name: SUTD
+    url: https://www.sutd.edu.sg/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
@@ -47,9 +47,11 @@ profiles:
   #   url: https://orcid.org/
 
 interests:
-  - Artificial Intelligence
-  - Computational Linguistics
-  - Information Retrieval
+  - Deep Learning
+  - Computer Vision
+  - Robotics
+  - HCI
+
 
 education:
   - area: PhD Artificial Intelligence
@@ -84,26 +86,27 @@ education:
       - lorem ipsum dolor sit amet, consectetur adipiscing elit
       - lorem ipsum dolor sit amet, consectetur adipiscing elit
 work:
-  - position: Director of Cloud Infrastructure
-    company_name: GenCoin
-    company_url: ''
+  
+  - position: Reseach Assitant Intern
+    company_name: SUTD
+    company_url: 'https://www.sutd.edu.sg/'
     company_logo: ''
-    date_start: 2021-01-01
+    date_start: 2024-12-02
+    date_end: ''
+    summary: |
+      Responsibilities include:
+      - Migrated infrastructure to a new data center
+      - lorem ipsum dolor sit amet, consectetur adipiscing elit
+      - lorem ipsum dolor sit amet, consectetur adipiscing elit
+  - position: AI Engineer
+    company_name: Braingaze
+    company_url: 'braingaze.com'
+    company_logo: ''
+    date_start: 2024-10-01
     date_end: ''
     summary: |2-
       Responsibilities include:
       - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-  - position: Backend Software Engineer
-    company_name: X
-    company_url: ''
-    company_logo: ''
-    date_start: 2016-01-01
-    date_end: 2020-12-31
-    summary: |
-      Responsibilities include:
-      - Migrated infrastructure to a new data center
       - lorem ipsum dolor sit amet, consectetur adipiscing elit
       - lorem ipsum dolor sit amet, consectetur adipiscing elit
 
@@ -112,9 +115,9 @@ work:
 skills:
   - name: Technical Skills
     items:
-      - name: Python
+      - name: Python | C++ | Javascript
         description: ''
-        percent: 80
+        # percent: 80
         icon: code-bracket
       - name: Data Science
         description: ''
