@@ -52,7 +52,7 @@ interests:
   - Robotics
   - HCI
 
-Technical Skills:
+technical Skills:
   - Deep Learning
   - Computer Vision
   - Robotics
@@ -152,11 +152,8 @@ skills:
 
 languages:
   - name: English
-    percent: 100
-  - name: Chinese
-    percent: 75
-  - name: Portuguese
-    percent: 25
+    
+  - name: Sinhalase
 
 # Awards.
 #   Add/remove as many awards below as you like.
