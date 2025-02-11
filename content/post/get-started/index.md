@@ -18,7 +18,7 @@ tags:
   - Markdown
 ---
 
-Welcome 👋
+<!-- Welcome 👋
 
 {{< toc mobile_only=true is_open=true >}}
 
@@ -62,7 +62,7 @@ As a token of appreciation for sponsoring, you can **unlock [these](https://hugo
 - **Create content** in [**Markdown**](https://docs.hugoblox.com/reference/markdown/), [**Jupyter**](https://docs.hugoblox.com/getting-started/cms/), or [**RStudio**](https://docs.hugoblox.com/getting-started/cms/)
 - **Plugin System** - Fully customizable [**color** and **font themes**](https://docs.hugoblox.com/getting-started/customize/)
 - **Display Code and Math** - Code syntax highlighting and LaTeX math supported
-- **Integrations** - [Google Analytics](https://analytics.google.com), [Disqus commenting](https://disqus.com), Maps, Contact Forms, and more!
+- **Integrations** - [Google Analytics](https://analytics.google.com), [Disqus commenting](https://disqus.com), Maps, Contact Forms, and more! -->
 <!-- - **Beautiful Site** - Simple and refreshing one-page design
 - **Industry-Leading SEO** - Help get your website found on search engines and social media
 - **Media Galleries** - Display your images and videos with captions in a customizable gallery
