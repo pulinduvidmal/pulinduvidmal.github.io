@@ -7,7 +7,7 @@ type: landing
 design:
   # Default section spacing
   spacing:
-    padding: [50px, 0, 50px, 0]
+    padding: [20px, 0, 20px, 0]
 
 sections:
   - block: resume-biography-3
@@ -102,7 +102,7 @@ sections:
       view: date-title-summary
       # Reduce spacing
       spacing:
-        padding: [0, 0, 0, 0]
+        padding: [20px, 0, 20px, 0]
   - block: cta-card
     demo: true # Only display this section in the Hugo Blox Builder demo site
     content:
