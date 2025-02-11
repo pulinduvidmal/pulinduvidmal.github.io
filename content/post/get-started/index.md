@@ -1,6 +1,6 @@
 ---
 title: 🎉 Finished semester 1 with a SGPA of 4.0 and got selected to  Electronics and Telecommunications Engineering
-# summary: Take full control of your personal brand and privacy by migrating away from the big tech platforms!
+
 date: 2023-02-18
 
 # Featured image
