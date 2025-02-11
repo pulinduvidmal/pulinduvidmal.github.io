@@ -1,7 +1,7 @@
 ---
-title: Got selected as a Finalist in Sri Lanka Robotics Challenge 2024!
+title: 👩🏼‍🏫 Teach academic courses
 summary: Embed videos, podcasts, code, LaTeX math, and even test students!
-date: 2024-03-28
+date: 2023-10-24
 math: true
 authors:
   - admin
