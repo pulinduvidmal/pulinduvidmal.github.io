@@ -1,7 +1,7 @@
 ---
-title: 	Got selected as a Finalists of ComFix 2024 organized by IEEE Communications Society Student Branch Chapter of University of Moratuwa
-
-date: 2024-03-21
+title: 📈 Communicate your results effectively with the best data visualizations
+summary: Use popular tools such as Plotly, Mermaid, and data frames.
+date: 2024-03-2`
 authors:
   - admin
 tags:

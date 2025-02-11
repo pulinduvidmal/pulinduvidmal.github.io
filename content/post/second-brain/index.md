@@ -1,7 +1,7 @@
 ---
 title: 🧠 Sharpen your thinking with a second brain
 summary: Create a personal knowledge base and share your knowledge with your peers.
-date: 2024-10-16
+date: 2024-10-6
 authors:
   - admin
 tags:
