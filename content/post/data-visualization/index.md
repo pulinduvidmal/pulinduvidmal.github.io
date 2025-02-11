@@ -4,7 +4,10 @@ title: 	Got selected as a Finalists of ComFix 2024 organized by IEEE Communicati
 date: 2024-03-21
 authors:
   - admin
-
+tags:
+  - Hugo
+  - Hugo Blox
+  - Markdown
 image:
   caption: 'Image credit: [**Unsplash**](https://unsplash.com)'
 ---

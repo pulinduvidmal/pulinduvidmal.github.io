@@ -1,6 +1,6 @@
 ---
 title: ✅ Selected for Top 30 entries in IEEE IES Generative AI Challenge- 2024
-summary: Selected for Top 30 entries in IEEE IES Generative AI Challenge- 2024
+summary: Easily manage your projects - create ideation mind maps, Gantt charts, todo lists, and more!
 date: 2024-02-10
 authors:
   - admin
