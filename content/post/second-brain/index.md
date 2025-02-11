@@ -1,12 +1,10 @@
 ---
-title: 🧠 Sharpen your thinking with a second brain
-summary: Create a personal knowledge base and share your knowledge with your peers.
-date: 2023-10-26
+title: First runners-up 🏆 in the Sri Lanka Circuits Challenge 2024, the open-ended electronic product design organized by the IEEE Sri Lanka ChallengeSphere.
+summary: First runners-up 🏆 in the Sri Lanka Circuits Challenge 2024, the open-ended electronic product design organized by the IEEE Sri Lanka ChallengeSphere.
+date: 2024-10-16
 authors:
   - admin
-tags:
-  - Second Brain
-  - Markdown
+
 image:
   caption: 'Image credit: [**Unsplash**](https://unsplash.com)'
 ---
