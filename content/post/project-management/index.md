@@ -1,7 +1,7 @@
 ---
-title: ✅ Manage your projects
-summary: Easily manage your projects - create ideation mind maps, Gantt charts, todo lists, and more!
-date: 2023-10-23
+title: ✅ Selected for Top 30 entries in IEEE IES Generative AI Challenge- 2024
+summary: Selected for Top 30 entries in IEEE IES Generative AI Challenge- 2024
+date: 2024-02-10
 authors:
   - admin
 tags:
