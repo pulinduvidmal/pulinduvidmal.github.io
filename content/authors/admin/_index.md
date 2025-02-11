@@ -115,9 +115,9 @@ work:
 skills:
   - name: Technical Skills
     items:
-      - name: Python | C++ | Javascript
+      - name: Python
         description: ''
-        # percent: 80
+        percent: 80
         icon: code-bracket
       - name: Data Science
         description: ''
@@ -133,21 +133,24 @@ skills:
     items:
       - name: Hiking
         description: ''
-        # percent: 60
+        percent: 60
         icon: person-simple-walk
-    
+      - name: Cats
+        description: ''
+        percent: 100
+        icon: cat
       - name: Photography
         description: ''
-        # percent: 80
+        percent: 80
         icon: camera
 
 languages:
   - name: English
-    # percent: 100
-  - name: Sinhalase
-    # percent: 75
-  # - name: Portuguese
-  #   percent: 25
+    percent: 100
+  - name: Chinese
+    percent: 75
+  - name: Portuguese
+    percent: 25
 
 # Awards.
 #   Add/remove as many awards below as you like.
