@@ -6,7 +6,7 @@ type: landing
 
 design:
   # Default section spacing
-  spacing: "10rem"
+  spacing: "5rem"
 
 sections:
   - block: resume-biography-3
