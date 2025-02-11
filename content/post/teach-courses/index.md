@@ -1,14 +1,11 @@
 ---
-title: 👩🏼‍🏫 Teach academic courses
-summary: Embed videos, podcasts, code, LaTeX math, and even test students!
-date: 2023-10-24
+title: Got selected as a Finalist in Sri Lanka Robotics Challenge 2024!
+summary: Got selected as a Finalist in Sri Lanka Robotics Challenge 2024!
+date: 2024-03-28
 math: true
 authors:
   - admin
-tags:
-  - Hugo
-  - Hugo Blox Builder
-  - Markdown
+
 image:
   caption: 'Embed rich media such as videos and LaTeX math'
 ---
