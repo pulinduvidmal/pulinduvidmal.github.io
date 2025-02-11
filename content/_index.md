@@ -8,7 +8,7 @@ design:
   # Default section spacing
   spacing: "6rem"
   view: article-grid
-  columns: '1'
+  columns: '2'
 
 
 sections:
