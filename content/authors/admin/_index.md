@@ -117,15 +117,15 @@ skills:
     items:
       - name: Python
         description: ''
-        percent: 80
+        # percent: 80
         icon: code-bracket
       - name: Data Science
         description: ''
-        percent: 100
+        # percent: 100
         icon: chart-bar
       - name: SQL
         description: ''
-        percent: 40
+        # percent: 40
         icon: circle-stack
   - name: Hobbies
     color: '#eeac02'
