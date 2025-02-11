@@ -52,6 +52,12 @@ interests:
   - Robotics
   - HCI
 
+Technical Skills:
+  - Deep Learning
+  - Computer Vision
+  - Robotics
+  - HCI
+
 
 education:
   - area: PhD Artificial Intelligence
@@ -186,4 +192,4 @@ awards:
 
 ## About Me
 
-Chien Shiung Wu is a professor of artificial intelligence at the Stanford AI Lab. Her research interests include distributed robotics, mobile computing and programmable matter. She leads the Robotic Neurobiology group, which develops self-reconfiguring robots, systems of self-organizing robots, and mobile sensor networks.
+Puindu Vidmal is a 3rd-year undergraduate student in the Electronic and Telecommunication Engineering Department at the University of Moratuwa. His research interests include distributed deep learning, computer vision, robotics, and human-computer interaction.
