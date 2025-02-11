@@ -7,7 +7,7 @@ type: landing
 design:
   # Default section spacing
   spacing:
-        padding: [10px, 10px, 10px, 10px]
+        padding: [50px, 50px, 50px, 50px]
 
 sections:
   - block: resume-biography-3
@@ -23,14 +23,14 @@ sections:
       css_class: dark
       background:
         color: black
-        # image:
-        #   # Add your image background to `assets/media/`.
-        #   filename: stacked-peaks.svg
-        #   filters:
-        #     brightness: 1.0
-        #   size: cover
-        #   position: center
-        #   parallax: false
+        image:
+          # Add your image background to `assets/media/`.
+          filename: stacked-peaks.svg
+          filters:
+            brightness: 1.0
+          size: cover
+          position: center
+          parallax: false
   - block: markdown
     content:
       title: '📚 My Research'
