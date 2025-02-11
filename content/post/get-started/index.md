@@ -5,17 +5,17 @@ date: 2023-02-18
 
 # Featured image
 # Place an image named `featured.jpg/png` in this page's folder and customize its options here.
-image:
-  caption: 'Image credit: [**Unsplash**](https://unsplash.com)'
+# image:
+#   caption: 'Image credit: [**Unsplash**](https://unsplash.com)'
 
-authors:
-  - admin
-  - Ted
+# authors:
+#   - admin
+#   - Ted
 
-tags:
-  - Academic
-  - Hugo Blox
-  - Markdown
+# tags:
+#   - Academic
+#   - Hugo Blox
+#   - Markdown
 ---
 
 Welcome 👋
