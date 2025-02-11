@@ -1,7 +1,7 @@
 ---
-title: 🎉 Easily create your own simple yet highly customizable blog
+title: 🎉 Finished semester 1 with a SGPA of 4.0 and got selected to  Electronics and Telecommunications Engineering
 summary: Take full control of your personal brand and privacy by migrating away from the big tech platforms!
-date: 2023-10-27
+date: 2023-02-18
 
 # Featured image
 # Place an image named `featured.jpg/png` in this page's folder and customize its options here.
