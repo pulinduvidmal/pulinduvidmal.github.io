@@ -101,9 +101,10 @@ work:
     date_end: ''
     summary: |
       Responsibilities include:
-      - Migrated infrastructure to a new data center
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
+      - Collaborating with CGH and NCID on robotics and computer vision project focusing on enhancing disinfection robot
+      - Capabilities by improving collision avoidance, optimizing path planning (TSP), and refining data structures.
+      - Exploring reinforcement learning for path generation and supporting RMF integration.
+      - Exploring LLM-based manipulation techniques for advanced robotic applications.
   - position: AI Engineer
     company_name: Braingaze
     company_url: 'braingaze.com'
@@ -112,9 +113,8 @@ work:
     date_end: ''
     summary: |2-
       Responsibilities include:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
+      - Developing eye-tracking methods and optimizing them using machine learning to identify eye movements effectively
+      - Designing and developing interactive games to diagnose and address eye-related problems
 
 # Skills
 # Add your own SVG icons to `assets/media/icons/`
