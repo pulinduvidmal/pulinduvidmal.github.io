@@ -119,17 +119,17 @@ skills:
     color: '#eeac02'
     color_border: '#f0bf23'
     items:
-      - name: Hiking
+      - name:  Volleyball, Cricket, Swimming
         description: ''
-        percent: 60
+        
         icon: person-simple-walk
       - name: Cats
         description: ''
-        percent: 100
+       
         icon: cat
       - name: Photography
         description: ''
-        percent: 80
+       
         icon: camera
 
 languages:
