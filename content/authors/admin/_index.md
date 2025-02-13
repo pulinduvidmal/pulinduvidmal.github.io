@@ -132,10 +132,10 @@ skills:
        
         icon: camera
 
-languages:
-  - name: English
+# languages:
+#   - name: English
     
-  - name: Sinhalase
+#   - name: Sinhalase
 
 # Awards.
 #   Add/remove as many awards below as you like.
