@@ -70,17 +70,17 @@ education:
       text: 'Read Thesis'
       url: 'https://example.com'
   
-  - area: BSc Artificial Intelligence
-    institution: Massachusetts Institute of Technology
-    date_start: 2016-01-01
-    date_end: 2020-12-31
+  - area: B.Sc. Engineering (Hons.) in Electronic and Telecommunication Engineering
+    institution: University of Moratuwa
+    date_start: 2022-10-02
+    date_end: 2026-10-02
     summary: |
-      GPA: 3.4/4.0
+      GPA: 3.78/4.0
       
       Courses included:
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
-      - lorem ipsum dolor sit amet, consectetur adipiscing elit
+      - Pattern Recognition
+      - Computer Vision
+      - Robotics
 work:
   
   - position: Reseach Assitant Intern
