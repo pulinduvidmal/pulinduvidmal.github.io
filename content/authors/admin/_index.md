@@ -60,6 +60,7 @@ technical Skills:
 
 
 education:
+
   
   - area: B.Sc. Engineering (Hons.) in Electronic and Telecommunication Engineering
     institution: University of Moratuwa
@@ -102,15 +103,15 @@ work:
 skills:
   - name: Technical Skills
     items:
-      - name: Python
+      - name: Python, C++, MATLAB, C, JavaScript, React
         description: ''
         # percent: 80
         icon: code-bracket
-      - name: Data Science
+      - name: Linux, ROS1/2, TensorFlow, PyTorch, SciPy, NodeRED, OpenCV, Keras, YOLO, Mediapipe
         description: ''
         # percent: 100
         icon: chart-bar
-      - name: SQL
+      - name:  Optimization, Calculus, Linear Algebra, Probability and Statistics, Numerical Methods, Applied Statistics,Differential Equations
         description: ''
         # percent: 40
         icon: circle-stack
