@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Reseacher | AI Engineer
+role: Reseacher
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
