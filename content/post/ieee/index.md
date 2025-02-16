@@ -1,5 +1,5 @@
 ---
-title: 	 First runners-up 🏆 in the Sri Lanka Circuits Challenge 2024, the open-ended electronic product design organized by the IEEE Sri Lanka ChallengeSphere.
+title: First runners-up 🏆 in the Sri Lanka Circuits Challenge 2024, the open-ended electronic product design organized by the IEEE Sri Lanka ChallengeSphere.
 
 date: 2024-10-18
 authors:
