@@ -1,13 +1,12 @@
 ---
-title: SLRC Vision Sysytem
-date: 2023-10-26
-external_link: https://github.com/pytorch/pytorch
+title: SLRC Vision System
+external_link: https://github.com/pulinduvidmal/SLRC-vision-system
 # tags:
 #   - Hugo
 #   - Wowchemy
 #   - Markdown
 ---
 
-PyTorch is a Python package that provides tensor computation (like NumPy) with strong GPU acceleration.
+Computer Vision system for identifying 3D-objects and identifying colors using Deep Learning and OpenCV. Made for SLRC 2024
 
 <!--more-->
