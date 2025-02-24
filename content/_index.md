@@ -36,9 +36,10 @@ sections:
       title: '📚 My Research'
       subtitle: ''
       text: |-
-        I am a passionate problem solver with expertise in robotics, machine learning, deep learning, and computer vision. As a self-motivated and hardworking individual, I am seeking opportunities to expand my knowledge base while making a positive impact on society.
-        
-        Please reach out to collaborate 😃
+        My research interests include distributed deep learning, computer vision, robotics, and human-computer interaction.
+
+        Please feel free to reach out for collaboration! 😃
+
     design:
       columns: '1'
   # - block: collection
