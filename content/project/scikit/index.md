@@ -1,6 +1,6 @@
 ---
 title: Sparkle-Robot 🤖
-date: None
+date: 2024..04.27
 external_link: https://github.com/pulinduvidmal/Sparkle-Robot
 
 ---
