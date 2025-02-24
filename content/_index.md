@@ -31,15 +31,15 @@ sections:
           size: cover
           position: center
           parallax: false
-  - block: markdown
-    content:
-      title: '📚 My Research'
-      subtitle: ''
-      text: |-
-        I am a passionate problem solver with expertise in robotics, machine learning, deep learning, and computer vision. As a self-motivated and hardworking individual, I am seeking opportunities to expand my knowledge base while making a positive impact on society.
+  # - block: markdown
+  #   content:
+  #     title: '📚 My Research'
+  #     subtitle: ''
+  #     text: |-
+  #       I am a passionate problem solver with expertise in robotics, machine learning, deep learning, and computer vision. As a self-motivated and hardworking individual, I am seeking opportunities to expand my knowledge base while making a positive impact on society.
         
-        Please reach out to collaborate 😃
-    design:
+  #       Please reach out to collaborate 😃
+  #   design:
       columns: '1'
   # - block: collection
   #   id: papers
