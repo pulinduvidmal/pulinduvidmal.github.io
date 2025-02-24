@@ -173,4 +173,4 @@ skills:
 
 Nice to e-meet you! I'm Puindu, a 3rd-year undergraduate student in the Electronic and Telecommunication Engineering Department at the University of Moratuwa.
 
-Currently, I am doing my internship at SUTD under Prof. Xuan Tan.
+Currently, I am doing my internship at SUTD under Prof. U-Xuan TAN.
