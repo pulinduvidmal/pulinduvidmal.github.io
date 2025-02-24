@@ -1,7 +1,7 @@
 ---
 title: SLRC Vision System
 date: 2024-03-31
-external_link: https://github.com/pytorch/pytorch
+external_link: https://github.com/pulinduvidmal/SLRC-vision-system
 # tags:
 #   - Hugo
 #   - Wowchemy
