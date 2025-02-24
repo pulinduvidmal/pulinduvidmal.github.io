@@ -1,13 +1,10 @@
 ---
-title: Pandas
-date: 2023-10-26
-external_link: https://github.com/pandas-dev/pandas
-tags:
-  - Hugo
-  - Wowchemy
-  - Markdown
+title:  Flower-Exchange-LSEG
+date: 2024-11-05
+external_link: https://github.com/pulinduvidmal/Flower-Exchange-LSEG
+
 ---
 
-Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures.
+This project implements a simplified Flower Exchange system as part of the C++ Workshop Series at the University of Moratuwa, organized by the London Stock Exchange Group (LSEG). The Flower Exchange allows traders to buy and sell various types of flowers through a simulated trading platform.
 
 <!--more-->
