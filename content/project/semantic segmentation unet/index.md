@@ -1,13 +1,10 @@
 ---
-title: scikit-learn
+title: Semantic_Segmentation_Using_U-Net
 date: 2023-10-26
-external_link: https://github.com/scikit-learn/scikit-learn
-tags:
-  - Hugo
-  - Wowchemy
-  - Markdown
+external_link: https://github.com/pulinduvidmal/Semantic_Segmentation_Using_U-Net
+
 ---
 
-scikit-learn is a Python module for machine learning built on top of SciPy and is distributed under the 3-Clause BSD license.
+This project implements a U-Net based approach for semantic segmentation of aerial images, using the Aerial Semantic Segmentation Drone Dataset. The model is designed to classify each pixel in the images into one of 23 categories, improving the understanding of urban scenes for safer autonomous drone navigation.
 
 <!--more-->
