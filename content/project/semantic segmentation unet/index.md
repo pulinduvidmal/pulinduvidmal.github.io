@@ -1,5 +1,5 @@
 ---
-title: Semantic_Segmentation_Using_U-Net
+title: Semantic Segmentation - U Net
 date: 2023-10-26
 external_link: https://github.com/pulinduvidmal/Semantic_Segmentation_Using_U-Net
 
