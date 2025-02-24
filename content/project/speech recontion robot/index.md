@@ -1,13 +1,10 @@
 ---
-title: scikit-learn
-date: 2023-10-26
-external_link: https://github.com/scikit-learn/scikit-learn
-tags:
-  - Hugo
-  - Wowchemy
-  - Markdown
----
+title: Speech Recognition Robot
 
-scikit-learn is a Python module for machine learning built on top of SciPy and is distributed under the 3-Clause BSD license.
+date: 2025-01-31
+external_link: https://github.com/pulinduvidmal/speech_recognition_robot
+
+---
+This project integrates OpenAI's Whisper model with a UR10 robotic arm to enable speech-controlled automation. Users give voice commands, which are transcribed using Whisper and processed by a Flask server to control the UR10 robot. The robot then performs specific assembly tasks based on the detected command.
 
 <!--more-->
