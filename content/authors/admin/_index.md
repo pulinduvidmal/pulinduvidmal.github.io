@@ -97,7 +97,17 @@ work:
       Responsibilities include:
       - Developing eye-tracking methods and optimizing them using machine learning to identify eye movements effectively
       - Designing and developing interactive games to diagnose and address eye-related problems
-    
+  - position: Technical coordinator | Volunteer
+    company_name: Sasnaka Sansada
+    company_url: 'https://sasnaka.org/'
+    company_logo: ''
+    date_start: 2020-10-01
+    date_end: ''
+    summary: |2-
+      Responsibilities include:
+      - Managed a team to create and update content for the Learnsteer website.
+      - Responsible for maintaining and overseeing the Learnsteer website.
+      - Conducted Ganitha Saviya seminars for O/L and A/L students.
 
 # Skills
 # Add your own SVG icons to `assets/media/icons/`
