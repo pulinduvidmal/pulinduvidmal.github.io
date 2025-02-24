@@ -6,7 +6,7 @@ type: landing
 
 design:
   # Default section spacing
-  spacing: "9rem"
+  spacing: "2rem"
 
 
 sections:
