@@ -1,9 +1,10 @@
 ---
-title: Lumina-AI-Tutor
-date: 2023-10-26
-external_link: https://github.com/CodeMaveriX/Lumina-AI-Tutor
+title: Smart Medibox
+date: 2024-02-26
+external_link: https://github.com/pulinduvidmal/Smart-Medibox.git
 
 ---
-Lumina – AI Tutor is an advanced AI system designed to provide a personalized learning experience for each student. It engages in natural conversations, understands the student's knowledge and preferences, and creates customized explanations, practice activities, and learning paths.
+ The Medibox project, initially developed for the EN2853- Embedded Systems and Applications module, is a smart device
+ that reminds users to take medication on time and monitors temperature and humidity for proper storage conditions.
 
 <!--more-->
