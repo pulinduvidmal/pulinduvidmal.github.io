@@ -1683,6 +1683,20 @@ section {
   flex-wrap: wrap;
 }
 
+/* Project Card View Details Link */
+.project-view-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--accent);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.project-view-link:hover {
+  color: var(--primary);
+}
+
 /* -------------------- Utility Classes -------------------- */
 .text-center {
   text-align: center;
