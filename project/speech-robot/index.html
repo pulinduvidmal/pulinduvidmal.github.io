@@ -4,27 +4,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="UART-FPGA - UART Transceiver implementation on FPGA">
-    <title>UART-FPGA | Pulindu Vidmal</title>
+    <meta name="description" content="Speech Recognition Robot - Voice-controlled UR10 robotic arm">
+    <title>Speech Recognition Robot | Pulindu Vidmal</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../../css/style.css">
 </head>
 
 <body>
     <nav class="navbar">
         <div class="container">
-            <a href="../index.html" class="nav-logo">PV</a>
+            <a href="../../index.html" class="nav-logo">PV</a>
             <ul class="nav-menu">
-                <li><a href="../index.html#skills" class="nav-link">Skills</a></li>
-                <li><a href="../index.html#projects" class="nav-link">Projects</a></li>
-                <li><a href="../index.html#experience" class="nav-link">Experience</a></li>
-                <li><a href="../news.html" class="nav-link">News</a></li>
-                <li><a href="../index.html#publications" class="nav-link">Blog</a></li>
-                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="../../index.html#skills" class="nav-link">Skills</a></li>
+                <li><a href="../../index.html#projects" class="nav-link">Projects</a></li>
+                <li><a href="../../index.html#experience" class="nav-link">Experience</a></li>
+                <li><a href="../../news.html" class="nav-link">News</a></li>
+                <li><a href="../../index.html#publications" class="nav-link">Blog</a></li>
+                <li><a href="../../index.html#contact" class="nav-link">Contact</a></li>
             </ul>
             <div class="nav-actions">
                 <button class="theme-toggle" aria-label="Toggle theme">
@@ -40,47 +40,50 @@
 
     <section class="project-detail" style="padding-top: 120px;">
         <div class="container">
-            <a href="../projects.html" class="back-link">← Back to Projects</a>
+            <a href="../../projects.html" class="back-link">← Back to Projects</a>
 
             <div class="project-detail-header fade-in">
-                <span class="project-category">Hardware/FPGA</span>
-                <h1>UART-FPGA Transceiver</h1>
+                <span class="project-category">Robotics</span>
+                <h1>Speech Recognition Robot</h1>
                 <div class="project-tech">
-                    <span class="tech-tag">Verilog</span>
-                    <span class="tech-tag">FPGA</span>
-                    <span class="tech-tag">Quartus</span>
-                    <span class="tech-tag">Digital Design</span>
+                    <span class="tech-tag">ROS 2</span>
+                    <span class="tech-tag">Whisper</span>
+                    <span class="tech-tag">PyTorch</span>
+                    <span class="tech-tag">URBasic</span>
                 </div>
             </div>
 
             <div class="project-detail-image fade-in">
-                <img src="../assets/images/projects/uart-fpga.png" alt="UART-FPGA">
+                <img src="../../assets/images/projects/speech-robot.png" alt="Speech Recognition Robot">
             </div>
 
             <div class="project-detail-content fade-in">
                 <h2>About the Project</h2>
-                <p>This project involves the design, implementation, and verification of a UART (Universal Asynchronous
-                    Receiver/Transmitter) transceiver using Verilog RTL. The implementation was carried out on Cyclone®
-                    IV EP4CE22F17C6N FPGA using Quartus Prime software.</p>
+                <p>This project integrates OpenAI's Whisper model with a UR10 robotic arm to enable speech-controlled
+                    automation. Users give voice commands, which are transcribed using Whisper and processed by a Flask
+                    server to control the UR10 robot. The robot then performs specific assembly tasks based on the
+                    detected command.</p>
 
                 <h3>Key Features</h3>
                 <ul>
-                    <li>Full-duplex UART transceiver design</li>
-                    <li>Configurable baud rate</li>
-                    <li>Verilog RTL implementation</li>
-                    <li>Synthesized on Cyclone IV FPGA</li>
-                    <li>Verified with testbenches</li>
+                    <li>Voice command recognition using finetuned Whisper ASR</li>
+                    <li>98% transcription accuracy for assembly task commands</li>
+                    <li>Real-time speech-to-robot control pipeline</li>
+                    <li>Flask server for command processing</li>
+                    <li>UR10 robotic arm integration via URBasic</li>
                 </ul>
 
-                <h3>Technologies</h3>
+                <h3>Technical Architecture</h3>
                 <ul>
-                    <li><strong>HDL</strong> - Verilog</li>
-                    <li><strong>FPGA</strong> - Intel Cyclone IV EP4CE22F17C6N</li>
-                    <li><strong>Tools</strong> - Quartus Prime, ModelSim</li>
+                    <li><strong>Speech Recognition</strong> - OpenAI Whisper (finetuned)</li>
+                    <li><strong>Backend</strong> - Flask server for command processing</li>
+                    <li><strong>Robot Control</strong> - URBasic library for UR10</li>
+                    <li><strong>Framework</strong> - ROS 2 for robot communication</li>
                 </ul>
 
                 <div class="project-links">
-                    <a href="https://github.com/pulinduvidmal" target="_blank" class="btn btn-primary">
+                    <a href="https://github.com/pulinduvidmal/speech_recognition_robot" target="_blank"
+                        class="btn btn-primary">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20"
                             height="20">
                             <path
@@ -101,7 +104,7 @@
         </div>
     </footer>
 
-    <script src="../js/main.js"></script>
+    <script src="../../js/main.js"></script>
 </body>
 
 </html>
