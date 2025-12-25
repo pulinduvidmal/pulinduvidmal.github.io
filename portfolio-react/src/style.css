@@ -440,6 +440,29 @@ section {
   color: var(--accent);
 }
 
+.typing-text {
+  color: var(--accent);
+}
+
+.typing-cursor {
+  color: var(--accent);
+  animation: blink 1s infinite;
+  margin-left: 2px;
+}
+
+@keyframes blink {
+
+  0%,
+  50% {
+    opacity: 1;
+  }
+
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
 .hero-description {
   font-size: 1.125rem;
   margin-bottom: 2rem;
