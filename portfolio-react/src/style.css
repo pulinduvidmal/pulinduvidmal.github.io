@@ -969,6 +969,40 @@ section {
   font-family: var(--font-mono);
 }
 
+.project-details-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--primary);
+  font-weight: 600;
+  transition: all var(--transition-fast);
+}
+
+.project-details-link:hover {
+  color: var(--accent);
+}
+
+.projects-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 3rem;
+}
+
+.see-all-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.projects-page {
+  padding-top: 120px;
+  min-height: 100vh;
+}
+
+.back-home {
+  margin-top: 3rem;
+  text-align: center;
+}
+
 /* -------------------- Experience Section -------------------- */
 .timeline {
   position: relative;
