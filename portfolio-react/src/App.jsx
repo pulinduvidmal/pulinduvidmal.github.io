@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useCallback } from 'react'
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom'
 import './style.css'
 import Navbar from './components/Navbar'
@@ -12,31 +12,47 @@ import ProjectsPage from './pages/ProjectsPage'
 function ScrollAnimationHandler() {
   const location = useLocation()
 
-  useEffect(() => {
-    // Initialize scroll animations
-    const initScrollAnimations = () => {
-      const fadeElements = document.querySelectorAll('.fade-in')
+  const initScrollAnimations = useCallback(() => {
+    const fadeElements = document.querySelectorAll('.fade-in:not(.visible)')
 
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('visible')
-            observer.unobserve(entry.target)
-          }
-        })
-      }, {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible')
+          observer.unobserve(entry.target)
+        }
       })
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    })
 
-      fadeElements.forEach(el => observer.observe(el))
+    fadeElements.forEach(el => observer.observe(el))
+
+    return observer
+  }, [])
+
+  useEffect(() => {
+    // Initial setup with delay to ensure DOM is ready
+    const timer = setTimeout(() => {
+      initScrollAnimations()
+    }, 200)
+
+    // Also watch for new elements being added to DOM
+    const mutationObserver = new MutationObserver(() => {
+      initScrollAnimations()
+    })
+
+    mutationObserver.observe(document.body, {
+      childList: true,
+      subtree: true
+    })
+
+    return () => {
+      clearTimeout(timer)
+      mutationObserver.disconnect()
     }
-
-    // Small delay to ensure DOM is ready
-    const timer = setTimeout(initScrollAnimations, 100)
-
-    return () => clearTimeout(timer)
-  }, [location])
+  }, [location, initScrollAnimations])
 
   return null
 }
