@@ -5,29 +5,34 @@
 
 /* -------------------- CSS Variables -------------------- */
 :root {
-  /* Colors - Light Mode */
+  /* Colors - Light Mode (Improved) */
   --bg-primary: #f8fafc;
   --bg-secondary: #ffffff;
-  --bg-tertiary: #f1f5f9;
-  --text-primary: #0f172a;
+  --bg-tertiary: #e2e8f0;
+  --text-primary: #1e293b;
   --text-secondary: #475569;
-  --text-muted: #94a3b8;
+  --text-muted: #64748b;
   --primary: #6366f1;
   --primary-light: #818cf8;
   --primary-dark: #4f46e5;
-  --accent: #06b6d4;
-  --accent-light: #22d3ee;
+  --accent: #0891b2;
+  --accent-light: #06b6d4;
   --gradient-primary: linear-gradient(135deg, #6366f1 0%, #06b6d4 100%);
   --gradient-hero: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #6366f1 100%);
-  --border-color: #e2e8f0;
-  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
-  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
-  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --border-color: #cbd5e1;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.08);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.12), 0 2px 4px -2px rgb(0 0 0 / 0.08);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.15), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.15), 0 8px 10px -6px rgb(0 0 0 / 0.1);
 
   /* Glass effect */
-  --glass-bg: rgba(255, 255, 255, 0.7);
-  --glass-border: rgba(255, 255, 255, 0.3);
+  --glass-bg: rgba(255, 255, 255, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.5);
+
+  /* Card backgrounds for light mode */
+  --card-bg: #ffffff;
+  --card-border: #e2e8f0;
+  --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.08);
 
   /* Spacing */
   --section-padding: 6rem;
@@ -70,6 +75,9 @@
   --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.4), 0 8px 10px -6px rgb(0 0 0 / 0.3);
   --glass-bg: rgba(30, 41, 59, 0.8);
   --glass-border: rgba(51, 65, 85, 0.5);
+  --card-bg: #1e293b;
+  --card-border: #334155;
+  --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.3);
 }
 
 /* -------------------- Reset & Base -------------------- */
@@ -2331,4 +2339,57 @@ a {
 
 .social-link:hover {
   transform: translateY(-3px) scale(1.1);
+}
+
+/* Light Mode Specific Overrides */
+[data-theme="light"] .navbar {
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="light"] .skill-category,
+[data-theme="light"] .project-card,
+[data-theme="light"] .blog-card,
+[data-theme="light"] .news-item,
+[data-theme="light"] .timeline-content,
+[data-theme="light"] .publication-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--card-shadow);
+}
+
+[data-theme="light"] .hero-stats {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme="light"] .skill-tag,
+[data-theme="light"] .tech-tag,
+[data-theme="light"] .pub-link,
+[data-theme="light"] .social-link {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+[data-theme="light"] .skill-tag:hover,
+[data-theme="light"] .tech-tag:hover,
+[data-theme="light"] .pub-link:hover,
+[data-theme="light"] .social-link:hover {
+  background: var(--primary);
+  color: white;
+}
+
+[data-theme="light"] .project-overlay {
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+}
+
+[data-theme="light"] .project-overlay .project-link {
+  color: #0f172a;
+  background: white;
+}
+
+[data-theme="light"] .project-overlay .project-link:hover {
+  background: var(--primary);
+  color: white;
 }

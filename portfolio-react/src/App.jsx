@@ -60,7 +60,7 @@ function ScrollAnimationHandler() {
 function App() {
   return (
     <Router>
-      <div className="app" data-theme="dark">
+      <div className="app">
         <ScrollAnimationHandler />
         <Navbar />
         <Routes>
