@@ -25,7 +25,9 @@ function Navbar() {
     return (
         <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
             <div className="container">
-                <Link to="/" className="nav-logo">PV</Link>
+                <Link to="/" className="nav-logo">
+                    <span className="logo-text">P</span><span className="logo-accent">V</span>
+                </Link>
 
                 <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>
                     {isHome ? (
