@@ -25,7 +25,7 @@
             "description": "Won First Runners-up in the Sri Lanka Circuits Challenge 2024, an open-ended electronic product design competition organized by IEEE Sri Lanka ChallengeSphere. Our team developed a Smart Glass system to assist visually impaired individuals by integrating real-time object detection, obstacle avoidance, and audio feedback.",
             "date": "Oct 18, 2024",
             "icon": "🏆",
-            "image": "assets/images/news/circuits-challenge.jpg"
+            "image": "assets/images/news/ieee.jpg"
         },
         {
             "id": "braingaze-start",
@@ -52,7 +52,7 @@
             "description": "Conducted an educational workshop about signal processing and their applications at Taxila Central College in Horana with IEEE Signal Processing Society. Covered fundamental concepts and practical demonstrations for 150+ participants.",
             "date": "Mar 5, 2024",
             "icon": "📚",
-            "image": "assets/images/news/workshop.jpg"
+            "image": "assets/images/news/outreach.jpg"
         },
         {
             "id": "ieee-genai",

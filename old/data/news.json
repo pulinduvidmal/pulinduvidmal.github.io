@@ -1,0 +1,76 @@
+{
+    "news": [
+        {
+            "id": "sutd-intern",
+            "title": "Started Working as Research Assistant Intern at SUTD",
+            "summary": "Working under Prof. U-Xuan TAN on robotics and computer vision projects.",
+            "description": "Joined Singapore University of Technology and Design as a Research Assistant Intern, working on cutting-edge robotics and computer vision projects in collaboration with CGH and NCID. Focus areas include disinfection robot improvements, LLM/VLM-based manipulation, and reinforcement learning for path planning.",
+            "date": "Dec 5, 2024",
+            "icon": "🎓",
+            "image": "assets/images/news/sutd.jpg"
+        },
+        {
+            "id": "spark-finalist",
+            "title": "Got Selected as a Finalist in SPARK Challenge 2024",
+            "summary": "Developing a solution for traffic light synchronization using computer vision.",
+            "description": "Developing an innovative solution for traffic light synchronization near junctions, enabling automatic adjustment of timing based on traffic conditions using computer vision and deep learning. This project aims to reduce traffic congestion and improve road safety.",
+            "date": "Nov 5, 2024",
+            "icon": "🚀",
+            "image": ""
+        },
+        {
+            "id": "circuits-runnerup",
+            "title": "First Runners-up 🏆 in Sri Lanka Circuits Challenge 2024",
+            "summary": "Developed a Smart Glass system for visually impaired individuals.",
+            "description": "Won First Runners-up in the Sri Lanka Circuits Challenge 2024, an open-ended electronic product design competition organized by IEEE Sri Lanka ChallengeSphere. Our team developed a Smart Glass system to assist visually impaired individuals by integrating real-time object detection, obstacle avoidance, and audio feedback.",
+            "date": "Oct 18, 2024",
+            "icon": "🏆",
+            "image": "assets/images/news/circuits-challenge.jpg"
+        },
+        {
+            "id": "braingaze-start",
+            "title": "Started Working as ML & R&D Engineer at Braingaze",
+            "summary": "Developing machine learning-based eye-tracking methods.",
+            "description": "Joined Braingaze as a part-time ML & R&D Engineer, developing machine learning-based eye-tracking methods to detect eye movements accurately and efficiently for medical applications.",
+            "date": "Oct 5, 2024",
+            "icon": "💼",
+            "image": ""
+        },
+        {
+            "id": "slrc-finalist",
+            "title": "Got Selected as a Finalist in SLRC 2024",
+            "summary": "Developed a vision-based robotic system for the competition.",
+            "description": "Our team developed a vision-based robotic system for the Sri Lanka Robotics Challenge 2024, where we were selected as finalists. The robot was designed to perform multiple tasks, including line following, wall following, shooting, box picking, and precise measurements.",
+            "date": "Mar 31, 2024",
+            "icon": "🤖",
+            "image": "assets/images/news/slrc.jpg"
+        },
+        {
+            "id": "school-workshop",
+            "title": "Conducted a School Workshop on Signal Processing",
+            "summary": "Teaching signal processing concepts to students.",
+            "description": "Conducted an educational workshop about signal processing and their applications at Taxila Central College in Horana with IEEE Signal Processing Society. Covered fundamental concepts and practical demonstrations for 150+ participants.",
+            "date": "Mar 5, 2024",
+            "icon": "📚",
+            "image": "assets/images/news/workshop.jpg"
+        },
+        {
+            "id": "ieee-genai",
+            "title": "Selected for Top 30 in IEEE IES Generative AI Challenge",
+            "summary": "Criminal Face Sketch Generator selected out of 150 international teams.",
+            "description": "Implementation of a Criminal Face Sketch Generator using Generative AI was selected for the Top 30 entries out of 150 international teams in the IEEE IES Generative AI Challenge 2024.",
+            "date": "Feb 10, 2024",
+            "icon": "🎯",
+            "image": ""
+        },
+        {
+            "id": "semester1-gpa",
+            "title": "Finished Semester 1 with SGPA 4.0",
+            "summary": "Got selected to Electronics and Telecommunications Engineering.",
+            "description": "Achieved a perfect SGPA of 4.0 in Semester 1 at University of Moratuwa and got selected to the Department of Electronic and Telecommunication Engineering based on academic performance.",
+            "date": "Feb 18, 2023",
+            "icon": "🎉",
+            "image": ""
+        }
+    ]
+}
