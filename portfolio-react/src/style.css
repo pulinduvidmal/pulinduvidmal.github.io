@@ -1000,6 +1000,27 @@ section {
   color: var(--accent);
 }
 
+.project-github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-left: 1rem;
+  margin-top: 1rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all var(--transition-fast);
+}
+
+.project-github-link:hover {
+  color: var(--primary);
+}
+
+.project-github-link svg {
+  width: 18px;
+  height: 18px;
+}
+
 .projects-footer {
   display: flex;
   justify-content: flex-end;

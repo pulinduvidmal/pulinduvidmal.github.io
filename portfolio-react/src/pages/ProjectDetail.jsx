@@ -95,7 +95,10 @@ function ProjectDetail() {
 
                 <div className="project-detail-header fade-in">
                     <span className="project-category">
-                        {project.category === 'ai' ? 'AI/ML' : project.category.charAt(0).toUpperCase() + project.category.slice(1)}
+                        {Array.isArray(project.category)
+                            ? project.category.map(c => c === 'ai' ? 'AI/ML' : c.toUpperCase()).join(' & ')
+                            : (project.category === 'ai' ? 'AI/ML' : project.category.charAt(0).toUpperCase() + project.category.slice(1))
+                        }
                     </span>
                     <h1>{project.title}</h1>
                     <div className="project-tech">
