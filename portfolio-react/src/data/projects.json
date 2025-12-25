@@ -7,7 +7,7 @@
                 "ai"
             ],
             "description": "ML pipeline to quantify Extra-Cellular Matrix from fiber probe images using encoder networks and semi-supervised learning.",
-            "image": "assets/images/projects/",
+            "image": "assets/images/projects/ecm-analysis.png",
             "github": "https://github.com/pulinduvidmal",
             "demo": "",
             "tech": [
@@ -61,17 +61,19 @@
             "title": "SLRC Vision System",
             "category": [
                 "robotics",
+                "ai",
                 "hardware"
             ],
-            "description": "Computer vision system for SLRC 2024 with MobileNetV2 object detection, quantization-aware training, and PID-controlled robotic gripper.",
+            "description": "Computer Vision system for identifying 3D-objects and colors for SLRC 2024. Powered by TensorFlow, Keras, and OpenCV with MobileNetV1 transfer learning.",
             "image": "assets/images/projects/slrc-vision.png",
             "github": "https://github.com/pulinduvidmal/SLRC-vision-system",
             "demo": "",
             "tech": [
+                "Python",
                 "TensorFlow",
                 "OpenCV",
                 "Raspberry Pi",
-                "PID"
+                "Keras"
             ],
             "featured": true
         },
@@ -101,7 +103,7 @@
                 "ai"
             ],
             "description": "Stable Diffusion-based forensic facial synthesis using textual inversion and LoRA finetuning for law enforcement.",
-            "image": "assets/images/projects/",
+            "image": "assets/images/projects/criminal-face.png",
             "github": "https://github.com/AiGen-ENTC",
             "demo": "",
             "tech": [
@@ -137,7 +139,7 @@
                 "ai"
             ],
             "description": "Semantic segmentation of medical imagery using U-Net architecture for precise region of interest detection.",
-            "image": "assets/images/projects/",
+            "image": "assets/images/projects/unet-segmentation.png",
             "github": "https://github.com/pulinduvidmal/Semantic_Segmentation_Using_U-Net",
             "demo": "",
             "tech": [
@@ -163,7 +165,7 @@
                 "IoT",
                 "Arduino",
                 "C++",
-                "Mobile App"
+                "Web App"
             ],
             "featured": false
         },
@@ -174,7 +176,7 @@
                 "robotics"
             ],
             "description": "Autonomous robot designed for the SLRC competition, featuring high-speed line following and puzzle solving algorithms.",
-            "image": "assets/images/projects/",
+            "image": "assets/images/projects/slrc-sparkle.png",
             "github": "https://github.com/pulinduvidmal/SLRC-Sparkle-Robot",
             "demo": "",
             "tech": [
@@ -193,7 +195,7 @@
                 "iot"
             ],
             "description": "Automated clothesline system that detects rain using sensors and automatically retracts to protect laundry.",
-            "image": "assets/images/projects/",
+            "image": "assets/images/projects/smart-clothesline.png",
             "github": "https://github.com/pulinduvidmal/Automatic-Retractable-Clothesline-System",
             "demo": "",
             "tech": [
@@ -211,7 +213,7 @@
                 "ai"
             ],
             "description": "Real-time traffic sign recognition and classification system using Convolutional Neural Networks.",
-            "image": "assets/images/projects/",
+            "image": "assets/images/projects/traffic-sign-class.png",
             "github": "https://github.com/pulinduvidmal/Traffic-Sign-Classification",
             "demo": "",
             "tech": [
@@ -247,7 +249,7 @@
                 "hardware"
             ],
             "description": "Design and simulation of a 5-band audio equalizer using active filters to adjust frequency response.",
-            "image": "assets/images/projects/",
+            "image": "assets/images/projects/audio-equalizer.png",
             "github": "https://github.com/pulinduvidmal/FIVE-BAND-AUDIO-EQUALIZER",
             "demo": "",
             "tech": [
@@ -259,20 +261,22 @@
             "featured": false
         },
         {
-            "id": "electromavericks",
-            "title": "ElectroMavericks Software",
+            "id": "transformer-maintenance",
+            "title": "Transformer Maintenance System",
             "category": [
-                "web"
+                "web",
+                "ai"
             ],
-            "description": "Collaborative software project developed by the ElectroMavericks team, focusing on modular web solutions.",
-            "image": "assets/images/projects/",
+            "description": "Web-based platform for transformer thermal inspections featuring AI anomaly detection, interactive annotation, and digital record generation.",
+            "image": "assets/images/projects/electromavericks.png",
             "github": "https://github.com/ElectroMavericks-Software-Project",
             "demo": "",
             "tech": [
                 "React",
-                "Node.js",
-                "Web Development",
-                "Team Project"
+                "Java",
+                "Spring Boot",
+                "Computer Vision",
+                "Deep Learning"
             ],
             "featured": false
         }
