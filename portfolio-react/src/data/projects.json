@@ -22,7 +22,8 @@
             "id": "lumina-ai-tutor",
             "title": "Lumina AI Tutor",
             "category": [
-                "ai"
+                "ai",
+                "web"
             ],
             "description": "AI-driven personalized learning platform that adapts lessons and feedback to individual student needs using Socratic-style hints.",
             "image": "assets/images/projects/lumina.png",
@@ -228,7 +229,7 @@
                 "robotics"
             ],
             "description": "Robotic arm system designed for automated pick and place operations using inverse kinematics.",
-            "image": "assets/images/projects/",
+            "image": "assets/images/projects/pick-and-place.png",
             "github": "https://github.com/Pick-and-Place-Robot",
             "demo": "",
             "tech": [
@@ -236,6 +237,42 @@
                 "Inverse Kinematics",
                 "Arduino",
                 "Servo Control"
+            ],
+            "featured": false
+        },
+        {
+            "id": "audio-equalizer",
+            "title": "5-Band Audio Equalizer",
+            "category": [
+                "hardware"
+            ],
+            "description": "Design and simulation of a 5-band audio equalizer using active filters to adjust frequency response.",
+            "image": "assets/images/projects/",
+            "github": "https://github.com/pulinduvidmal/FIVE-BAND-AUDIO-EQUALIZER",
+            "demo": "",
+            "tech": [
+                "Analog Electronics",
+                "Multisim",
+                "Filter Design",
+                "PCB"
+            ],
+            "featured": false
+        },
+        {
+            "id": "electromavericks",
+            "title": "ElectroMavericks Software",
+            "category": [
+                "web"
+            ],
+            "description": "Collaborative software project developed by the ElectroMavericks team, focusing on modular web solutions.",
+            "image": "assets/images/projects/",
+            "github": "https://github.com/ElectroMavericks-Software-Project",
+            "demo": "",
+            "tech": [
+                "React",
+                "Node.js",
+                "Web Development",
+                "Team Project"
             ],
             "featured": false
         }
