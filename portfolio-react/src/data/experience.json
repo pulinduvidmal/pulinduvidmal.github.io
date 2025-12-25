@@ -41,6 +41,14 @@
             "date": "2022 - 2026",
             "description": "Electronic and Telecommunication Engineering • CGPA: 3.80/4.0",
             "courses": "Pattern Recognition, Machine Vision, Signal Processing, Robotics, IoT"
+        },
+        {
+            "id": "high school",
+            "title": "GCE Advanced Level",
+            "institution": "Richmond College Galle, Sri Lanka",
+            "date": "2018 - 2020",
+            "description": "Physical science Stream • Grade: 3A",
+            "courses": "Mathematics, Physics, Chemistry"
         }
     ]
 }
