@@ -2073,17 +2073,179 @@ section {
 }
 
 .fade-in:nth-child(3) {
-  transition-delay: 0.2s;
+  transition-delay: 0.15s;
 }
 
 .fade-in:nth-child(4) {
-  transition-delay: 0.3s;
+  transition-delay: 0.2s;
 }
 
 .fade-in:nth-child(5) {
-  transition-delay: 0.4s;
+  transition-delay: 0.25s;
 }
 
 .fade-in:nth-child(6) {
-  transition-delay: 0.5s;
+  transition-delay: 0.3s;
+}
+
+.fade-in:nth-child(7) {
+  transition-delay: 0.35s;
+}
+
+.fade-in:nth-child(8) {
+  transition-delay: 0.4s;
+}
+
+/* -------------------- Keyframe Animations -------------------- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  25% {
+    transform: translate(30px, -30px) scale(1.1);
+  }
+
+  50% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+
+  75% {
+    transform: translate(20px, 10px) scale(1.05);
+  }
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Hero animations */
+.hero-text {
+  animation: fadeInUp 1s ease;
+}
+
+.hero-image {
+  animation: fadeInUp 1s ease 0.3s backwards;
+}
+
+/* Hero particle effects */
+.hero-gradient {
+  position: absolute;
+  inset: 0;
+  background: var(--gradient-hero);
+  opacity: 0.05;
+  z-index: -2;
+}
+
+.hero-pattern {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.hero-pattern::before,
+.hero-pattern::after {
+  content: '';
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.4;
+  animation: float 20s infinite ease-in-out;
+}
+
+.hero-pattern::before {
+  background: var(--primary);
+  top: 10%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.hero-pattern::after {
+  background: var(--accent);
+  bottom: 20%;
+  right: 10%;
+  animation-delay: -10s;
+}
+
+/* Section enter animations */
+section {
+  position: relative;
+}
+
+/* Card hover animations */
+.skill-category,
+.project-card,
+.news-item,
+.news-full-item,
+.timeline-content,
+.publication-card {
+  transition: all var(--transition-base);
+}
+
+.skill-category:hover,
+.project-card:hover,
+.news-item:hover,
+.news-full-item:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-xl);
+}
+
+/* Link hover animations */
+a {
+  transition: color var(--transition-fast);
+}
+
+/* Button hover animations */
+.btn {
+  transition: all var(--transition-fast);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Social link animations */
+.social-link {
+  transition: all var(--transition-fast);
+}
+
+.social-link:hover {
+  transform: translateY(-3px) scale(1.1);
 }
