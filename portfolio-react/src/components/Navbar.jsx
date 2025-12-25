@@ -36,7 +36,7 @@ function Navbar() {
                             <li><a href="#projects" className="nav-link">Projects</a></li>
                             <li><a href="#experience" className="nav-link">Experience</a></li>
                             <li><Link to="/news" className="nav-link">News</Link></li>
-                            <li><a href="#publications" className="nav-link">Blog</a></li>
+                            <li><a href="#blog" className="nav-link">Blog</a></li>
                             <li><a href="#contact" className="nav-link">Contact</a></li>
                         </>
                     ) : (
@@ -45,7 +45,7 @@ function Navbar() {
                             <li><Link to="/#projects" className="nav-link">Projects</Link></li>
                             <li><Link to="/#experience" className="nav-link">Experience</Link></li>
                             <li><Link to="/news" className="nav-link">News</Link></li>
-                            <li><Link to="/#publications" className="nav-link">Blog</Link></li>
+                            <li><Link to="/#blog" className="nav-link">Blog</Link></li>
                             <li><Link to="/#contact" className="nav-link">Contact</Link></li>
                         </>
                     )}
