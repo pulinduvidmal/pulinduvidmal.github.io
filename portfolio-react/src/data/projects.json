@@ -3,7 +3,9 @@
         {
             "id": "ecm-analysis",
             "title": "ECM Fiber Probe Analysis",
-            "category": "ai",
+            "category": [
+                "ai"
+            ],
             "description": "ML pipeline to quantify Extra-Cellular Matrix from fiber probe images using encoder networks and semi-supervised learning.",
             "image": "assets/images/projects/",
             "github": "https://github.com/pulinduvidmal",
@@ -19,7 +21,9 @@
         {
             "id": "lumina-ai-tutor",
             "title": "Lumina AI Tutor",
-            "category": "ai",
+            "category": [
+                "ai"
+            ],
             "description": "AI-driven personalized learning platform that adapts lessons and feedback to individual student needs using Socratic-style hints.",
             "image": "assets/images/projects/lumina.png",
             "github": "https://github.com/CodeMaveriX",
@@ -92,7 +96,9 @@
         {
             "id": "criminal-face",
             "title": "Criminal Face Generator",
-            "category": "ai",
+            "category": [
+                "ai"
+            ],
             "description": "Stable Diffusion-based forensic facial synthesis using textual inversion and LoRA finetuning for law enforcement.",
             "image": "assets/images/projects/",
             "github": "https://github.com/AiGen-ENTC",

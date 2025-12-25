@@ -8,7 +8,9 @@ function ProjectsPage() {
 
     const filteredProjects = filter === 'all'
         ? projectsData.projects
-        : projectsData.projects.filter(p => p.category === filter)
+        : projectsData.projects.filter(p =>
+            Array.isArray(p.category) ? p.category.includes(filter) : p.category === filter
+        )
 
     return (
         <section className="projects-page">
@@ -42,7 +44,12 @@ function ProjectsPage() {
                                 </div>
                             </div>
                             <div className="project-content">
-                                <span className="project-category">{project.category === 'ai' ? 'AI/ML' : project.category.toUpperCase()}</span>
+                                <span className="project-category">
+                                    {Array.isArray(project.category)
+                                        ? project.category.map(c => c === 'ai' ? 'AI/ML' : c.toUpperCase()).join(' & ')
+                                        : (project.category === 'ai' ? 'AI/ML' : project.category.toUpperCase())
+                                    }
+                                </span>
                                 <h3>{project.title}</h3>
                                 <p>{project.description}</p>
                                 <div className="project-tech">
