@@ -53,9 +53,6 @@ function Hero() {
                         <div className="avatar-container">
                             <div className="avatar-glow"></div>
                             <img src="/assets/images/avatar.jpg" alt="Pulindu Vidmal" />
-                            <div className="avatar-badge">
-                                <span className="badge-text">🇱🇰</span>
-                            </div>
                         </div>
                     </div>
                 </div>
