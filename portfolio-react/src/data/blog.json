@@ -5,21 +5,21 @@
             "title": "LSTM Networks: Modern Exploration and Research",
             "description": "Deep dive into LSTM architecture and applications",
             "date": "Apr 2024",
-            "url": "https://medium.com/@celonvp"
+            "url": "https://medium.com/@celonvp/lstm-networks-modern-exploration-and-research-7a8e9cd5bb41"
         },
         {
             "id": "vlm-jetson",
             "title": "Deploying VLMs on Jetson AGX Orin",
             "description": "Vision-Language Models on edge devices",
             "date": "Mar 2024",
-            "url": "https://medium.com/@celonvp"
+            "url": "https://medium.com/@celonvp/deploying-vision-language-models-vlms-on-jetson-agx-orin-c4f2fd1ee63d"
         },
         {
             "id": "hci-guide",
             "title": "What is Human-Computer Interaction (HCI)?",
             "description": "A beginner's guide to the future of technology",
             "date": "Feb 2024",
-            "url": "https://medium.com/@celonvp"
+            "url": "https://medium.com/@celonvp/what-is-human-computer-interaction-hci-a-beginners-guide-to-the-future-of-technology-5697cb1036ab"
         }
     ]
 }
