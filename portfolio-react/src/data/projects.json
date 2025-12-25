@@ -1,6 +1,22 @@
 {
     "projects": [
         {
+            "id": "ecm-analysis",
+            "title": "ECM Fiber Probe Analysis",
+            "category": "ai",
+            "description": "ML pipeline to quantify Extra-Cellular Matrix from fiber probe images using encoder networks and semi-supervised learning.",
+            "image": "assets/images/projects/",
+            "github": "https://github.com/pulinduvidmal",
+            "demo": "",
+            "tech": [
+                "PyTorch",
+                "Feature Embeddings",
+                "Semi-Supervised learning",
+                "Regression Aware Learning"
+            ],
+            "featured": true
+        },
+        {
             "id": "lumina-ai-tutor",
             "title": "Lumina AI Tutor",
             "category": "ai",
@@ -19,7 +35,10 @@
         {
             "id": "blind-guide",
             "title": "Blind Guide - Smart Glass",
-            "category": "ai",
+            "category": [
+                "ai",
+                "hardware"
+            ],
             "description": "Smart Glass with Cane system for visually impaired navigation using YOLOv8, BLIP, GPT-4, and real-time audio feedback.",
             "image": "assets/images/projects/blind-guide.png",
             "github": "https://github.com/Smart-Glass-with-Cane",
@@ -35,7 +54,10 @@
         {
             "id": "slrc-vision",
             "title": "SLRC Vision System",
-            "category": "robotics",
+            "category": [
+                "robotics",
+                "hardware"
+            ],
             "description": "Computer vision system for SLRC 2024 with MobileNetV2 object detection, quantization-aware training, and PID-controlled robotic gripper.",
             "image": "assets/images/projects/slrc-vision.png",
             "github": "https://github.com/pulinduvidmal/SLRC-vision-system",
@@ -51,7 +73,10 @@
         {
             "id": "speech-robot",
             "title": "Speech Recognition Robot",
-            "category": "robotics",
+            "category": [
+                "robotics",
+                "hardware"
+            ],
             "description": "Speech-controlled UR10 robotic arm using finetuned Whisper ASR, achieving 98% transcription accuracy for assembly tasks.",
             "image": "assets/images/projects/speech-robot.png",
             "github": "https://github.com/pulinduvidmal/speech_recognition_robot",
@@ -69,7 +94,7 @@
             "title": "Criminal Face Generator",
             "category": "ai",
             "description": "Stable Diffusion-based forensic facial synthesis using textual inversion and LoRA finetuning for law enforcement.",
-            "image": "assets/images/projects/medibox.png",
+            "image": "assets/images/projects/",
             "github": "https://github.com/AiGen-ENTC",
             "demo": "",
             "tech": [
@@ -81,19 +106,132 @@
             "featured": true
         },
         {
-            "id": "ecm-analysis",
-            "title": "ECM Fiber Probe Analysis",
-            "category": "ai",
-            "description": "ML pipeline to quantify Extra-Cellular Matrix from fiber probe images using encoder networks and semi-supervised learning.",
+            "id": "uart-fpga",
+            "title": "UART FPGA Implementation",
+            "category": [
+                "hardware"
+            ],
+            "description": "Implementation of Universal Asynchronous Receiver-Transmitter (UART) protocol on FPGA using Verilog.",
             "image": "assets/images/projects/uart-fpga.png",
-            "github": "https://github.com/pulinduvidmal",
+            "github": "https://github.com/pulinduvidmal/UART-FPGA",
+            "demo": "",
+            "tech": [
+                "Verilog",
+                "FPGA",
+                "Xilinx Vivado",
+                "Digital Design"
+            ],
+            "featured": false
+        },
+        {
+            "id": "unet-segmentation",
+            "title": "Medical Image Segmentation",
+            "category": [
+                "ai"
+            ],
+            "description": "Semantic segmentation of medical imagery using U-Net architecture for precise region of interest detection.",
+            "image": "assets/images/projects/",
+            "github": "https://github.com/pulinduvidmal/Semantic_Segmentation_Using_U-Net",
             "demo": "",
             "tech": [
                 "PyTorch",
-                "Feature Embeddings",
-                "Semi-Supervised"
+                "U-Net",
+                "Computer Vision",
+                "Deep Learning"
             ],
-            "featured": true
+            "featured": false
+        },
+        {
+            "id": "smart-medibox",
+            "title": "Smart Medibox",
+            "category": [
+                "hardware",
+                "iot"
+            ],
+            "description": "IoT-enabled smart medicine box with automated scheduling, mobile app integration, and adherence tracking.",
+            "image": "assets/images/projects/medibox.png",
+            "github": "https://github.com/pulinduvidmal/Smart-Medibox",
+            "demo": "",
+            "tech": [
+                "IoT",
+                "Arduino",
+                "C++",
+                "Mobile App"
+            ],
+            "featured": false
+        },
+        {
+            "id": "slrc-sparkle",
+            "title": "Sparkle - SLRC Robot",
+            "category": [
+                "robotics"
+            ],
+            "description": "Autonomous robot designed for the SLRC competition, featuring high-speed line following and puzzle solving algorithms.",
+            "image": "assets/images/projects/",
+            "github": "https://github.com/pulinduvidmal/SLRC-Sparkle-Robot",
+            "demo": "",
+            "tech": [
+                "Robotics",
+                "Arduino",
+                "PID Control",
+                "Sensors"
+            ],
+            "featured": false
+        },
+        {
+            "id": "smart-clothesline",
+            "title": "Auto Retractable Clothesline",
+            "category": [
+                "hardware",
+                "iot"
+            ],
+            "description": "Automated clothesline system that detects rain using sensors and automatically retracts to protect laundry.",
+            "image": "assets/images/projects/",
+            "github": "https://github.com/pulinduvidmal/Automatic-Retractable-Clothesline-System",
+            "demo": "",
+            "tech": [
+                "Automation",
+                "Rain Sensors",
+                "Arduino",
+                "Prototyping"
+            ],
+            "featured": false
+        },
+        {
+            "id": "traffic-sign-class",
+            "title": "Traffic Sign Classification",
+            "category": [
+                "ai"
+            ],
+            "description": "Real-time traffic sign recognition and classification system using Convolutional Neural Networks.",
+            "image": "assets/images/projects/",
+            "github": "https://github.com/pulinduvidmal/Traffic-Sign-Classification",
+            "demo": "",
+            "tech": [
+                "Python",
+                "TensorFlow",
+                "CNN",
+                "OpenCV"
+            ],
+            "featured": false
+        },
+        {
+            "id": "pick-place-robot",
+            "title": "Pick and Place Robot",
+            "category": [
+                "robotics"
+            ],
+            "description": "Robotic arm system designed for automated pick and place operations using inverse kinematics.",
+            "image": "assets/images/projects/",
+            "github": "https://github.com/Pick-and-Place-Robot",
+            "demo": "",
+            "tech": [
+                "Robotics",
+                "Inverse Kinematics",
+                "Arduino",
+                "Servo Control"
+            ],
+            "featured": false
         }
     ]
 }
