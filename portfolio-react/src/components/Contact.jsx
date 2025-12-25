@@ -7,13 +7,43 @@ function Contact() {
         subject: '',
         message: ''
     })
-    const [submitted, setSubmitted] = useState(false)
+    const [status, setStatus] = useState('idle') // idle, sending, success, error
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault()
-        // For now just show success
-        setSubmitted(true)
-        setTimeout(() => setSubmitted(false), 3000)
+        setStatus('sending')
+
+        try {
+            const response = await fetch('https://api.web3forms.com/submit', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify({
+                    access_key: 'bf4b4d9e-7944-47e8-9e38-3b63e2c4e8c3',
+                    from_name: formData.name,
+                    email: formData.email,
+                    subject: `Portfolio Contact: ${formData.subject}`,
+                    message: formData.message,
+                    to: 'pulinduvidmal552@gmail.com'
+                })
+            })
+
+            const data = await response.json()
+
+            if (data.success) {
+                setStatus('success')
+                setFormData({ name: '', email: '', subject: '', message: '' })
+                setTimeout(() => setStatus('idle'), 5000)
+            } else {
+                setStatus('error')
+                setTimeout(() => setStatus('idle'), 5000)
+            }
+        } catch (error) {
+            setStatus('error')
+            setTimeout(() => setStatus('idle'), 5000)
+        }
     }
 
     return (
@@ -118,8 +148,8 @@ function Contact() {
                                     required
                                 ></textarea>
                             </div>
-                            <button type="submit" className="btn btn-primary btn-block">
-                                {submitted ? '✓ Message Sent!' : (
+                            <button type="submit" className="btn btn-primary btn-block" disabled={status === 'sending'}>
+                                {status === 'sending' ? 'Sending...' : status === 'success' ? '✓ Message Sent!' : status === 'error' ? '✗ Failed. Try Again' : (
                                     <>
                                         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" />
