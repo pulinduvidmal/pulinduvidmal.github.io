@@ -134,11 +134,11 @@
         },
         {
             "id": "unet-segmentation",
-            "title": "Medical Image Segmentation",
+            "title": "Aerial Image Segmentation",
             "category": [
                 "ai"
             ],
-            "description": "Semantic segmentation of medical imagery using U-Net architecture for precise region of interest detection.",
+            "description": "Semantic segmentation of aerial drone imagery using U-Net architecture for precise urban scene understanding.",
             "image": "assets/images/projects/unet-segmentation.png",
             "github": "https://github.com/pulinduvidmal/Semantic_Segmentation_Using_U-Net",
             "demo": "",
