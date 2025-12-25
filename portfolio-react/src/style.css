@@ -770,6 +770,14 @@ section {
   height: 26px;
 }
 
+.skill-icon.blue {
+  background: linear-gradient(135deg, #3b82f6 0%, #60a5fa 100%);
+}
+
+.skill-icon.pink {
+  background: linear-gradient(135deg, #ec4899 0%, #f472b6 100%);
+}
+
 .skill-category h4 {
   font-size: 1.25rem;
 }
