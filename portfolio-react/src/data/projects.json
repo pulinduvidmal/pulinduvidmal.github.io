@@ -1,0 +1,99 @@
+{
+    "projects": [
+        {
+            "id": "lumina-ai-tutor",
+            "title": "Lumina AI Tutor",
+            "category": "ai",
+            "description": "AI-driven personalized learning platform that adapts lessons and feedback to individual student needs using Socratic-style hints.",
+            "image": "assets/images/projects/lumina.png",
+            "github": "https://github.com/CodeMaveriX",
+            "demo": "",
+            "tech": [
+                "PyTorch",
+                "Gemini",
+                "GPT-4",
+                "React"
+            ],
+            "featured": true
+        },
+        {
+            "id": "blind-guide",
+            "title": "Blind Guide - Smart Glass",
+            "category": "ai",
+            "description": "Smart Glass with Cane system for visually impaired navigation using YOLOv8, BLIP, GPT-4, and real-time audio feedback.",
+            "image": "assets/images/projects/blind-guide.png",
+            "github": "https://github.com/Smart-Glass-with-Cane",
+            "demo": "",
+            "tech": [
+                "YOLOv8",
+                "GPT-4",
+                "BLIP",
+                "PyTorch"
+            ],
+            "featured": true
+        },
+        {
+            "id": "slrc-vision",
+            "title": "SLRC Vision System",
+            "category": "robotics",
+            "description": "Computer vision system for SLRC 2024 with MobileNetV2 object detection, quantization-aware training, and PID-controlled robotic gripper.",
+            "image": "assets/images/projects/slrc-vision.png",
+            "github": "https://github.com/pulinduvidmal/SLRC-vision-system",
+            "demo": "",
+            "tech": [
+                "TensorFlow",
+                "OpenCV",
+                "Raspberry Pi",
+                "PID"
+            ],
+            "featured": true
+        },
+        {
+            "id": "speech-robot",
+            "title": "Speech Recognition Robot",
+            "category": "robotics",
+            "description": "Speech-controlled UR10 robotic arm using finetuned Whisper ASR, achieving 98% transcription accuracy for assembly tasks.",
+            "image": "assets/images/projects/speech-robot.png",
+            "github": "https://github.com/pulinduvidmal/speech_recognition_robot",
+            "demo": "",
+            "tech": [
+                "ROS 2",
+                "Whisper",
+                "PyTorch",
+                "URBasic"
+            ],
+            "featured": true
+        },
+        {
+            "id": "criminal-face",
+            "title": "Criminal Face Generator",
+            "category": "ai",
+            "description": "Stable Diffusion-based forensic facial synthesis using textual inversion and LoRA finetuning for law enforcement.",
+            "image": "assets/images/projects/medibox.png",
+            "github": "https://github.com/AiGen-ENTC",
+            "demo": "",
+            "tech": [
+                "Stable Diffusion",
+                "ONNX",
+                "PyTorch",
+                "HuggingFace"
+            ],
+            "featured": true
+        },
+        {
+            "id": "ecm-analysis",
+            "title": "ECM Fiber Probe Analysis",
+            "category": "ai",
+            "description": "ML pipeline to quantify Extra-Cellular Matrix from fiber probe images using encoder networks and semi-supervised learning.",
+            "image": "assets/images/projects/uart-fpga.png",
+            "github": "https://github.com/pulinduvidmal",
+            "demo": "",
+            "tech": [
+                "PyTorch",
+                "Feature Embeddings",
+                "Semi-Supervised"
+            ],
+            "featured": true
+        }
+    ]
+}
