@@ -62,13 +62,15 @@ const projectDetails = {
         award: '🎯 Top 30 out of 150 teams - IEEE IES Generative AI Challenge 2024'
     },
     'ecm-analysis': {
-        fullDescription: `ML pipeline to quantify Extra-Cellular Matrix from fiber probe images using encoder networks and semi-supervised learning. This project focuses on medical image analysis for fiber optic endoscopy.`,
+        fullDescription: `Final Year Research Project: Research collaboration developing ML pipelines for quantifying Extra-Cellular Matrix from Lightcore fiber probe images. Built magnification-invariant embedding space using Rank-N-Contrast learning to map 10x, 20x, and 25x images to shared feature representations. Developed image synthesis models to generate high-quality microscope-equivalent images from low-resolution fiber probe data.`,
         features: [
             'Custom encoder networks for feature extraction',
+            'Magnification-invariant shared embedding space',
             'Semi-supervised learning with limited labeled data',
             'Multi-magnification image analysis',
-            'Quantitative ECM scoring'
-        ]
+            'High-quality 25x image synthesis from fiber probe inputs'
+        ],
+        badge: '🎓 Final Year Research Project'
     }
 }
 
@@ -133,6 +135,24 @@ function ProjectDetail() {
                             <ul>
                                 {details.technologies.map((tech, index) => (
                                     <li key={index}><strong>{tech.name}</strong> - {tech.desc}</li>
+                                ))}
+                            </ul>
+                        </>
+                    )}
+
+                    {details.badge && (
+                        <>
+                            <h3>Project Type</h3>
+                            <p><strong>{details.badge}</strong></p>
+                        </>
+                    )}
+
+                    {project.contributions && (
+                        <>
+                            <h3>My Contributions</h3>
+                            <ul>
+                                {project.contributions.map((contribution, index) => (
+                                    <li key={index}>{contribution}</li>
                                 ))}
                             </ul>
                         </>

@@ -4,17 +4,25 @@
             "id": "ecm-analysis",
             "title": "ECM Fiber Probe Analysis",
             "category": [
-                "ai"
+                "ai",
+                "research"
             ],
-            "description": "ML pipeline to quantify Extra-Cellular Matrix from fiber probe images using encoder networks and semi-supervised learning.",
+            "description": "Final Year Research: Magnification-invariant embeddings & high-quality image synthesis for in-vivo ECM quantification from fiber probe images.",
+            "longDescription": "Research collaboration with Old Domain Unviersity and Darkmoth college of engineering developing ML pipelines for quantifying Extra-Cellular Matrix from Lightcore fiber probe images.",
             "image": "assets/images/projects/ecm-analysis.png",
             "github": "https://github.com/pulinduvidmal",
             "demo": "",
             "tech": [
                 "PyTorch",
-                "Feature Embeddings",
-                "Semi-Supervised learning",
-                "Regression Aware Learning"
+                "Rank-N-Contrast Learning",
+                "PLIP Embeddings",
+                "Image Synthesis",
+                "Semi-Supervised Learning",
+                "GANs with Diffusion"
+            ],
+            "contributions": [
+                "Created magnification-invariant shared embedding space for multi-scale microscopy images",
+                "Developing high-quality 25x microscope image generation from lower magnification inputs using shared embedding space"
             ],
             "featured": true
         },
