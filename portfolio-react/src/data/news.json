@@ -2,6 +2,15 @@
     "news": [
         {
             "id": "sutd-intern",
+            "title": "Succesfully concluded Internship at SUTD",
+            "summary": "",
+            "description": "",
+            "date": "July 5, 2025",
+            "icon": "🎓",
+            "image": ""
+        },
+        {
+            "id": "sutd-intern",
             "title": "Started Working as Research Assistant Intern at SUTD",
             "summary": "Working under Prof. U-Xuan TAN on robotics and computer vision projects.",
             "description": "Joined Singapore University of Technology and Design as a Research Assistant Intern, working on cutting-edge robotics and computer vision projects in collaboration with CGH and NCID. Focus areas include disinfection robot improvements, LLM/VLM-based manipulation, and reinforcement learning for path planning.",
