@@ -1,54 +1,94 @@
 {
     "experience": [
         {
+            "id": "uom-instructor",
+            "title": "Visiting Instructor",
+            "company": "University of Moratuwa",
+            "date": "Jan 2026 - Present",
+            "description": "Supervising Signals and Systems, Electronics, and Telecommunication laboratory practical sessions.",
+            "type": "work"
+        },
+        {
             "id": "yaala-labs",
-            "title": "Software & R&D Engineer ",
+            "title": "Software and R&D Engineering",
             "company": "Yaala Labs",
-            "date": "Nov 2025 - Present",
-            "description": "Developing Python frameworks for AI agent systems with distributed state management.",
+            "date": "Oct 2025 - Mar 2026",
+            "description": "Contributed to Agent Kernel, an open-source, framework-agnostic runtime and adapter layer for building and running AI agents across multiple frameworks.",
             "type": "work"
         },
         {
             "id": "sutd",
             "title": "Research Assistant Intern",
             "company": "Singapore University of Technology and Design (SUTD)",
-            "date": "Dec 2024 - June 2025",
-            "description": "Worked with CGH and NCID on robotics and computer vision. Improved disinfection robot capabilities, implemented LLM/VLM-based manipulation, and applied reinforcement learning for path planning.",
+            "date": "Dec 2024 - Jun 2025",
+            "description": "Worked with CGH and NCID on robotics and computer vision. Improved a disinfection robot by implementing better collision avoidance, optimizing path planning using TSP, and refining data structures. Explored and implemented LLM/VLM based manipulation techniques.",
             "type": "work"
         },
         {
             "id": "braingaze",
-            "title": "ML & R&D Engineer Intern",
+            "title": "ML and R&D Engineering",
             "company": "Braingaze",
-            "date": "Oct 2024 - July 2025",
-            "description": "Developed machine learning-based eye-tracking methods to detect eye movements accurately and efficiently.",
+            "date": "Oct 2024 - Jul 2025",
+            "description": "Developed and implemented machine learning and deep learning based eye-tracking methods to detect eye movements accurately and efficiently.",
             "type": "work"
         },
         {
             "id": "sasnaka",
             "title": "Technical Coordinator & Volunteer Teacher",
-            "company": "Sasnaka Sansada",
+            "company": "Sasnaka Sansanda",
             "date": "Jan 2022 - Present",
-            "description": "Developed and maintained platform's tech stack. Taught mathematics to underprivileged students in rural areas.",
+            "description": "Developed and maintained the platform's tech stack to deliver online learning content. Taught mathematics to underprivileged students in rural areas.",
+            "type": "volunteer"
+        },
+        {
+            "id": "slrc-uom",
+            "title": "Head of Technical Operations",
+            "company": "SLRC Branch, UoM",
+            "date": "Jan 2024 - Present",
+            "description": "Coordinated technical systems for robotics competitions and led hardware/software integration.",
+            "type": "volunteer"
+        },
+        {
+            "id": "ieee-sps",
+            "title": "Assistant Secretary",
+            "company": "IEEE Signal Processing Society, UoM",
+            "date": "Mar 2023 - Present",
+            "description": "Managed society communications, meeting logistics, and coordinated technical sessions.",
+            "type": "volunteer"
+        },
+        {
+            "id": "ieee-ies",
+            "title": "Assistant Director of Public Relations",
+            "company": "IEEE Industrial Electronics Society, UoM",
+            "date": "Jan 2023 - Present",
+            "description": "Handled social media and public outreach campaigns.",
             "type": "volunteer"
         }
     ],
     "education": [
         {
             "id": "uom",
-            "title": "B.Sc. Engineering (Hons.)",
+            "title": "B.Sc. Engineering (Hons.) in Electronic and Telecommunication Engineering",
             "institution": "University of Moratuwa, Sri Lanka",
-            "date": "2022 - 2026",
-            "description": "Electronic and Telecommunication Engineering • CGPA: 3.80/4.0",
-            "courses": "Pattern Recognition, Machine Vision, Signal Processing, Robotics, IoT"
+            "date": "Aug 2022 - Present",
+            "description": "CGPA: 3.82/4.00",
+            "courses": "Pattern Recognition, Machine Vision, Signal Processing, Robotics, Embedded System and Applications, IoT"
         },
         {
             "id": "high school",
-            "title": "GCE Advanced Level",
-            "institution": "Richmond College Galle, Sri Lanka",
+            "title": "2020 G.C.E. A/L",
+            "institution": "Richmond College, Galle",
             "date": "2018 - 2020",
-            "description": "Physical science Stream • Grade: 3A",
-            "courses": "Mathematics, Physics, Chemistry"
+            "description": "Z-score: 2.1870 Result: 3A's",
+            "courses": "Combined Mathematics, Physics, Chemistry"
+        },
+        {
+            "id": "coursera",
+            "title": "Certifications",
+            "institution": "Coursera",
+            "date": "2020 - Present",
+            "description": "Completed various specializations and courses.",
+            "courses": "Machine Learning Specialization, Deep Learning Specialization, Mathematics for ML and Data Science, TensorFlow, Cybersecurity, MATLAB"
         }
     ]
 }

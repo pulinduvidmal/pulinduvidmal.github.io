@@ -46,7 +46,7 @@ function Experience() {
                                     <div className="timeline-dot"></div>
                                     <div className="timeline-content">
                                         <div className="timeline-header">
-                                            <h4>{edu.degree}</h4>
+                                            <h4>{edu.title}</h4>
                                             <span className="timeline-date">{edu.date}</span>
                                         </div>
                                         <p className="timeline-company">{edu.institution}</p>

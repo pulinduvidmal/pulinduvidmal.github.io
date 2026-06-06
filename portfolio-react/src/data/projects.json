@@ -27,6 +27,26 @@
             "featured": true
         },
         {
+            "id": "multi-modal-assistant",
+            "title": "Multi-Modal AI Assistant with Vision, Memory, and Conversational Intelligence",
+            "category": [
+                "ai"
+            ],
+            "description": "Intelligent assistant integrating CLIP, OpenAI LLMs, SAM, and LangChain to understand and reason over visual and textual inputs. Features image retrieval, RAG, and agent-based reasoning.",
+            "image": "",
+            "github": "",
+            "demo": "",
+            "tech": [
+                "CLIP",
+                "OpenAI LLMs",
+                "SAM",
+                "LangChain",
+                "FAISS",
+                "FastAPI"
+            ],
+            "featured": true
+        },
+        {
             "id": "lumina-ai-tutor",
             "title": "Lumina AI Tutor",
             "category": [
@@ -270,12 +290,12 @@
         },
         {
             "id": "transformer-maintenance",
-            "title": "Transformer Maintenance System",
+            "title": "Thermal Inspection System for Power Distribution Transformers",
             "category": [
                 "web",
                 "ai"
             ],
-            "description": "Web-based platform for transformer thermal inspections featuring AI anomaly detection, interactive annotation, and digital record generation.",
+            "description": "Full-stack web system for automated thermal anomaly detection in power transformers using computer vision and AI-based analysis.",
             "image": "assets/images/projects/electromavericks.png",
             "github": "https://github.com/ElectroMavericks-Software-Project",
             "demo": "",
