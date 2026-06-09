@@ -39,30 +39,6 @@
             "date": "Jan 2022 - Present",
             "description": "Developed and maintained the platform's tech stack to deliver online learning content. Taught mathematics to underprivileged students in rural areas.",
             "type": "volunteer"
-        },
-        {
-            "id": "slrc-uom",
-            "title": "Head of Technical Operations",
-            "company": "SLRC Branch, UoM",
-            "date": "Jan 2024 - Present",
-            "description": "Coordinated technical systems for robotics competitions and led hardware/software integration.",
-            "type": "volunteer"
-        },
-        {
-            "id": "ieee-sps",
-            "title": "Assistant Secretary",
-            "company": "IEEE Signal Processing Society, UoM",
-            "date": "Mar 2023 - Present",
-            "description": "Managed society communications, meeting logistics, and coordinated technical sessions.",
-            "type": "volunteer"
-        },
-        {
-            "id": "ieee-ies",
-            "title": "Assistant Director of Public Relations",
-            "company": "IEEE Industrial Electronics Society, UoM",
-            "date": "Jan 2023 - Present",
-            "description": "Handled social media and public outreach campaigns.",
-            "type": "volunteer"
         }
     ],
     "education": [

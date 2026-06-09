@@ -1,15 +1,6 @@
 {
     "news": [
         {
-            "id": "deans-list",
-            "title": "Consistently Placed on Dean's List",
-            "summary": "Semesters 1, 4, 5, 6, 7.",
-            "description": "Recognized on the Dean's List for outstanding academic performance in Semesters 1, 4, 5, 6, and 7 (Up to 7th semester) at the University of Moratuwa.",
-            "date": "2022 - Present",
-            "icon": "📜",
-            "image": ""
-        },
-        {
             "id": "sutd-intern",
             "title": "Succesfully concluded Internship at SUTD",
             "summary": "",
