@@ -6,7 +6,7 @@ function Footer() {
                     <div className="footer-brand">
                         <span className="gradient-text">Pulindu Vidmal</span>
                     </div>
-                    <p>&copy; 2024 Pulindu Vidmal. All rights reserved.</p>
+                    <p>&copy; {new Date().getFullYear()} Pulindu Vidmal. All rights reserved.</p>
                     <div className="footer-socials">
                         <a href="https://github.com/pulinduvidmal" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">

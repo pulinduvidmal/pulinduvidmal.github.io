@@ -1,6 +1,13 @@
 {
     "articles": [
         {
+            "id": "realtime-agent-team",
+            "title": "Production-Ready Voice Agents: Many Specialists, One Conversation",
+            "description": "How a team of AI voice agents can share one live conversation with Open Agent Kernel (OAK)",
+            "date": "Nov 2026",
+            "url": "https://openagentkernel.ai/blog/realtime-agent-team"
+        },
+        {
             "id": "lstm-networks",
             "title": "LSTM Networks: Modern Exploration and Research",
             "description": "Deep dive into LSTM architecture and applications",

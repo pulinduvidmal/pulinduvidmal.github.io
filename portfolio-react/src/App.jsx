@@ -57,11 +57,28 @@ function ScrollAnimationHandler() {
   return null
 }
 
+// Scroll to the linked section, or to the top of a new page
+function ScrollToSection() {
+  const { pathname, hash } = useLocation()
+
+  useEffect(() => {
+    if (!hash) {
+      window.scrollTo({ top: 0, behavior: 'instant' })
+      return
+    }
+    const timer = setTimeout(() => document.getElementById(hash.slice(1))?.scrollIntoView(), 50)
+    return () => clearTimeout(timer)
+  }, [pathname, hash])
+
+  return null
+}
+
 function App() {
   return (
     <Router>
       <div className="app">
         <ScrollAnimationHandler />
+        <ScrollToSection />
         <Navbar />
         <Routes>
           <Route path="/" element={<Home />} />

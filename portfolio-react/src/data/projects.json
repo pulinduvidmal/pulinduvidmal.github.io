@@ -7,101 +7,40 @@
                 "ai",
                 "research"
             ],
-            "description": "Final Year Research: Magnification-invariant embeddings & high-quality image synthesis for in-vivo ECM quantification from fiber probe images.",
-            "longDescription": "Research collaboration with Old Domain Unviersity and Darkmoth college of engineering developing ML pipelines for quantifying Extra-Cellular Matrix from Lightcore fiber probe images.",
+            "description": "Deep learning pipeline for quantifying ECM features such as collagen and elastin from in-vivo fiber-probe images.",
+            "longDescription": "Research with Old Dominion University on the quantitative comparison of ECM signatures in microscope and fiber-probe images.",
             "image": "assets/images/projects/ecm-analysis.png",
             "github": "https://github.com/pulinduvidmal",
             "demo": "",
             "tech": [
                 "PyTorch",
-                "Rank-N-Contrast Learning",
-                "PLIP Embeddings",
-                "Image Synthesis",
+                "Contrastive Learning",
+                "Rank-N-Contrast",
                 "Semi-Supervised Learning",
-                "GANs with Diffusion"
+                "Uncertainty Estimation"
             ],
             "contributions": [
-                "Created magnification-invariant shared embedding space for multi-scale microscopy images",
-                "Developing high-quality 25x microscope image generation from lower magnification inputs using shared embedding space"
+                "Designed an encoder that maps fiber-probe and microscope patches into a shared embedding space to overcome domain shift",
+                "Trained a scoring network with uncertainty estimates using contrastive and regression objectives",
+                "Curated the training dataset by registering images from both systems and simulating data for semi-supervised training"
             ],
             "featured": true
         },
         {
-            "id": "multi-modal-assistant",
-            "title": "Multi-Modal AI Assistant with Vision, Memory, and Conversational Intelligence",
+            "id": "criminal-face",
+            "title": "Criminal Face Generator",
             "category": [
                 "ai"
             ],
-            "description": "Intelligent assistant integrating CLIP, OpenAI LLMs, SAM, and LangChain to understand and reason over visual and textual inputs. Features image retrieval, RAG, and agent-based reasoning.",
-            "image": "",
-            "github": "",
+            "description": "Stable Diffusion-based forensic facial synthesis using textual inversion and LoRA finetuning for law enforcement.",
+            "image": "assets/images/projects/criminal-face.png",
+            "github": "https://github.com/AiGen-ENTC",
             "demo": "",
             "tech": [
-                "CLIP",
-                "OpenAI LLMs",
-                "SAM",
-                "LangChain",
-                "FAISS",
-                "FastAPI"
-            ],
-            "featured": true
-        },
-        {
-            "id": "lumina-ai-tutor",
-            "title": "Lumina AI Tutor",
-            "category": [
-                "ai",
-                "web"
-            ],
-            "description": "AI-driven personalized learning platform that adapts lessons and feedback to individual student needs using Socratic-style hints.",
-            "image": "assets/images/projects/lumina.png",
-            "github": "https://github.com/CodeMaveriX",
-            "demo": "",
-            "tech": [
+                "Stable Diffusion",
+                "ONNX",
                 "PyTorch",
-                "Gemini",
-                "GPT-4",
-                "React"
-            ],
-            "featured": true
-        },
-        {
-            "id": "blind-guide",
-            "title": "Blind Guide - Smart Glass",
-            "category": [
-                "ai",
-                "hardware"
-            ],
-            "description": "Smart Glass with Cane system for visually impaired navigation using YOLOv8, BLIP, GPT-4, and real-time audio feedback.",
-            "image": "assets/images/projects/blind-guide.png",
-            "github": "https://github.com/Smart-Glass-with-Cane",
-            "demo": "",
-            "tech": [
-                "YOLOv8",
-                "GPT-4",
-                "BLIP",
-                "PyTorch"
-            ],
-            "featured": true
-        },
-        {
-            "id": "slrc-vision",
-            "title": "SLRC Vision System",
-            "category": [
-                "robotics",
-                "ai",
-                "hardware"
-            ],
-            "description": "Computer Vision system for identifying 3D-objects and colors for SLRC 2024. Powered by TensorFlow, Keras, and OpenCV with MobileNetV1 transfer learning.",
-            "image": "assets/images/projects/slrc-vision.png",
-            "github": "https://github.com/pulinduvidmal/SLRC-vision-system",
-            "demo": "",
-            "tech": [
-                "Python",
-                "TensorFlow",
-                "OpenCV",
-                "Raspberry Pi",
-                "Keras"
+                "HuggingFace"
             ],
             "featured": true
         },
@@ -125,20 +64,61 @@
             "featured": true
         },
         {
-            "id": "criminal-face",
-            "title": "Criminal Face Generator",
+            "id": "blind-guide",
+            "title": "Blind Guide - Smart Glass",
             "category": [
-                "ai"
+                "ai",
+                "hardware"
             ],
-            "description": "Stable Diffusion-based forensic facial synthesis using textual inversion and LoRA finetuning for law enforcement.",
-            "image": "assets/images/projects/criminal-face.png",
-            "github": "https://github.com/AiGen-ENTC",
+            "description": "Smart Glass with Cane system for visually impaired navigation using YOLOv8, BLIP, GPT-4, and real-time audio feedback.",
+            "image": "assets/images/projects/blind-guide.png",
+            "github": "https://github.com/Smart-Glass-with-Cane",
             "demo": "",
             "tech": [
-                "Stable Diffusion",
-                "ONNX",
+                "YOLOv8",
+                "GPT-4",
+                "BLIP",
+                "PyTorch"
+            ],
+            "featured": true
+        },
+        {
+            "id": "lumina-ai-tutor",
+            "title": "Lumina AI Tutor",
+            "category": [
+                "ai",
+                "web"
+            ],
+            "description": "AI-driven personalized learning platform that adapts lessons and feedback to individual student needs using Socratic-style hints.",
+            "image": "assets/images/projects/lumina.png",
+            "github": "https://github.com/CodeMaveriX",
+            "demo": "",
+            "tech": [
                 "PyTorch",
-                "HuggingFace"
+                "Gemini",
+                "GPT-4",
+                "React"
+            ],
+            "featured": true
+        },
+        {
+            "id": "slrc-vision",
+            "title": "SLRC Vision System",
+            "category": [
+                "robotics",
+                "ai",
+                "hardware"
+            ],
+            "description": "Computer vision system that identifies 3D objects and their colors for SLRC 2024, using a quantized MobileNetV2 on Raspberry Pi.",
+            "image": "assets/images/projects/slrc-vision.png",
+            "github": "https://github.com/pulinduvidmal/SLRC-vision-system",
+            "demo": "",
+            "tech": [
+                "Python",
+                "TensorFlow",
+                "OpenCV",
+                "Raspberry Pi",
+                "Keras"
             ],
             "featured": true
         },

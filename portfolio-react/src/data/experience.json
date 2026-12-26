@@ -1,19 +1,31 @@
 {
     "experience": [
         {
+            "id": "yaala-labs",
+            "title": "Software and R&D Engineering",
+            "company": "Yaala Labs",
+            "date": "Oct 2025 - Present",
+            "description": "Contributing to Open Agent Kernel (OAK), an open-source, framework-agnostic runtime for building and running AI agents across multiple frameworks.",
+            "type": "work",
+            "link": {
+                "text": "Open Agent Kernel (OAK)",
+                "url": "https://openagentkernel.ai/"
+            }
+        },
+        {
             "id": "uom-instructor",
             "title": "Visiting Instructor",
             "company": "University of Moratuwa",
-            "date": "Jan 2026 - Present",
+            "date": "Jan 2026 - Jun 2026",
             "description": "Supervising Signals and Systems, Electronics, and Telecommunication laboratory practical sessions.",
             "type": "work"
         },
         {
-            "id": "yaala-labs",
-            "title": "Software and R&D Engineering",
-            "company": "Yaala Labs",
-            "date": "Oct 2025 - Mar 2026",
-            "description": "Contributed to Agent Kernel, an open-source, framework-agnostic runtime and adapter layer for building and running AI agents across multiple frameworks.",
+            "id": "odu",
+            "title": "Undergraduate Student Researcher",
+            "company": "Old Dominion University",
+            "date": "Jun 2025 - Dec 2026",
+            "description": "Supervised by Dr. Dushan Wadduwage. Built a deep learning pipeline to quantify ECM features such as collagen and elastin from noisy, low-resolution in-vivo fiber-probe images, using contrastive and regression objectives with uncertainty estimates.",
             "type": "work"
         },
         {
@@ -28,17 +40,9 @@
             "id": "braingaze",
             "title": "ML and R&D Engineering",
             "company": "Braingaze",
-            "date": "Oct 2024 - Jul 2025",
+            "date": "Oct 2024 - Aug 2025",
             "description": "Developed and implemented machine learning and deep learning based eye-tracking methods to detect eye movements accurately and efficiently.",
             "type": "work"
-        },
-        {
-            "id": "sasnaka",
-            "title": "Technical Coordinator & Volunteer Teacher",
-            "company": "Sasnaka Sansanda",
-            "date": "Jan 2022 - Present",
-            "description": "Developed and maintained the platform's tech stack to deliver online learning content. Taught mathematics to underprivileged students in rural areas.",
-            "type": "volunteer"
         }
     ],
     "education": [
@@ -46,8 +50,8 @@
             "id": "uom",
             "title": "B.Sc. Engineering (Hons.) in Electronic and Telecommunication Engineering",
             "institution": "University of Moratuwa, Sri Lanka",
-            "date": "Aug 2022 - Present",
-            "description": "CGPA: 3.82/4.00",
+            "date": "Aug 2022 - Jun 2026",
+            "description": "First Class Honours, Minor in Mathematics. GPA: 3.84/4.00",
             "courses": "Pattern Recognition, Machine Vision, Signal Processing, Robotics, Embedded System and Applications, IoT"
         },
         {
@@ -65,6 +69,66 @@
             "date": "2020 - Present",
             "description": "Completed various specializations and courses.",
             "courses": "Machine Learning Specialization, Deep Learning Specialization, Mathematics for ML and Data Science, TensorFlow, Cybersecurity, MATLAB"
+        }
+    ],
+    "leadership": [
+        {
+            "id": "slrc",
+            "title": "Head of Technical Operations",
+            "company": "SLRC Branch, University of Moratuwa",
+            "date": "Jan 2024 - Jun 2026",
+            "description": "Coordinated technical systems and led hardware/software integration for one of Sri Lanka's premier robotics competitions, supporting 50+ teams."
+        },
+        {
+            "id": "sps",
+            "title": "Assistant Secretary",
+            "company": "IEEE Signal Processing Society, UoM",
+            "date": "Mar 2023 - Jun 2026",
+            "description": "Managed society communications and coordinated events and technical sessions for 100+ members."
+        },
+        {
+            "id": "ies",
+            "title": "Assistant Director of Public Relations",
+            "company": "IEEE Industrial Electronics Society, UoM",
+            "date": "Jan 2023 - Jun 2026",
+            "description": "Handled social media and public outreach campaigns."
+        },
+        {
+            "id": "sasnaka",
+            "title": "Technical Coordinator & Volunteer Teacher",
+            "company": "Sasnaka Sansanda",
+            "date": "Jan 2022 - Jun 2026",
+            "description": "Developed and maintained the online learning platform and taught mathematics to underprivileged students in rural areas."
+        }
+    ],
+    "awards": [
+        {
+            "title": "First Runner-Up, IEEE Circuit Challenge",
+            "year": "2024"
+        },
+        {
+            "title": "Top 30 of 150 teams, IEEE IES Generative AI Challenge",
+            "year": "2024"
+        },
+        {
+            "title": "Finalist, Sri Lanka Robotics Challenge (University Category)",
+            "year": "2024"
+        },
+        {
+            "title": "Finalist, IEEE ComSoc ComFix",
+            "year": "2024"
+        },
+        {
+            "title": "Finalist, Spark Challenge",
+            "year": "2024"
+        },
+        {
+            "title": "Mahapola Higher Education (Merit) and Jinnah Scholarship",
+            "year": "2022"
+        },
+        {
+            "title": "Dean's List, semesters 1, 4, 5, 6, 7 and 8",
+            "year": "2022 - 2026"
         }
     ]
 }

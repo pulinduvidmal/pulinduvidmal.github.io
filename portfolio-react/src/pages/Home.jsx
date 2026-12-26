@@ -10,10 +10,10 @@ function Home() {
     return (
         <main>
             <Hero />
-            <Skills />
-            <Projects />
             <Experience />
+            <Projects />
             <News />
+            <Skills />
             <Blog />
             <Contact />
         </main>

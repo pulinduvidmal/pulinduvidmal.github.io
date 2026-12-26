@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react'
 function Navbar() {
     const [isScrolled, setIsScrolled] = useState(false)
     const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
-    const [isDark, setIsDark] = useState(true)
+    const [isDark, setIsDark] = useState(() => localStorage.getItem('theme') === 'dark')
     const location = useLocation()
 
     useEffect(() => {
@@ -15,10 +15,13 @@ function Navbar() {
         return () => window.removeEventListener('scroll', handleScroll)
     }, [])
 
-    const toggleTheme = () => {
-        setIsDark(!isDark)
-        document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark')
-    }
+    useEffect(() => {
+        const theme = isDark ? 'dark' : 'light'
+        document.documentElement.setAttribute('data-theme', theme)
+        localStorage.setItem('theme', theme)
+    }, [isDark])
+
+    const toggleTheme = () => setIsDark(!isDark)
 
     const isHome = location.pathname === '/'
 
@@ -29,26 +32,14 @@ function Navbar() {
                     <span className="logo-text">P</span><span className="logo-accent">V</span>
                 </Link>
 
-                <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`}>
-                    {isHome ? (
-                        <>
-                            <li><a href="#skills" className="nav-link">Skills</a></li>
-                            <li><a href="#projects" className="nav-link">Projects</a></li>
-                            <li><a href="#experience" className="nav-link">Experience</a></li>
-                            <li><Link to="/news" className="nav-link">News</Link></li>
-                            <li><a href="#blog" className="nav-link">Blog</a></li>
-                            <li><a href="#contact" className="nav-link">Contact</a></li>
-                        </>
-                    ) : (
-                        <>
-                            <li><Link to="/#skills" className="nav-link">Skills</Link></li>
-                            <li><Link to="/#projects" className="nav-link">Projects</Link></li>
-                            <li><Link to="/#experience" className="nav-link">Experience</Link></li>
-                            <li><Link to="/news" className="nav-link">News</Link></li>
-                            <li><Link to="/#blog" className="nav-link">Blog</Link></li>
-                            <li><Link to="/#contact" className="nav-link">Contact</Link></li>
-                        </>
-                    )}
+                <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
+                    {[['experience', 'Research'], ['projects', 'Projects'], ['news', 'News'], ['skills', 'Skills'], ['contact', 'Contact']].map(([id, label]) => (
+                        <li key={id}>
+                            {isHome
+                                ? <a href={`#${id}`} className="nav-link">{label}</a>
+                                : <Link to={`/#${id}`} className="nav-link">{label}</Link>}
+                        </li>
+                    ))}
                 </ul>
 
                 <div className="nav-actions">

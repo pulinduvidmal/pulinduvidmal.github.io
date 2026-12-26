@@ -1,10 +1,28 @@
 {
     "news": [
         {
-            "id": "sutd-intern",
-            "title": "Succesfully concluded Internship at SUTD",
-            "summary": "",
-            "description": "",
+            "id": "graduation",
+            "title": "Graduated with First Class Honours",
+            "summary": "B.Sc. Engineering (Hons.) in Electronic and Telecommunication Engineering from the University of Moratuwa, with a Minor in Mathematics.",
+            "description": "B.Sc. Engineering (Hons.) in Electronic and Telecommunication Engineering from the University of Moratuwa, with a Minor in Mathematics.",
+            "date": "June 2026",
+            "icon": "🎓",
+            "image": ""
+        },
+        {
+            "id": "yaala-start",
+            "title": "Joined Yaala Labs",
+            "summary": "Started in Software and R&D Engineering, contributing to Open Agent Kernel (OAK), an open-source runtime for AI agents.",
+            "description": "Started in Software and R&D Engineering, contributing to Open Agent Kernel (OAK), an open-source runtime for AI agents.",
+            "date": "October 2025",
+            "icon": "💼",
+            "image": ""
+        },
+        {
+            "id": "sutd-intern-end",
+            "title": "Successfully concluded Internship at SUTD",
+            "summary": "Completed my Research Assistant internship at the Singapore University of Technology and Design.",
+            "description": "Completed my Research Assistant internship at the Singapore University of Technology and Design.",
             "date": "July 5, 2025",
             "icon": "🎓",
             "image": ""

@@ -1,63 +1,42 @@
-import { useState, useEffect } from 'react'
-
 function Hero() {
-    const texts = ['AI and ML Enthusiast', 'Computer Vision Developer', 'Agentic System Builder', 'Robotics Enthusiast']
-    const [displayText, setDisplayText] = useState('')
-    const [textIndex, setTextIndex] = useState(0)
-    const [isDeleting, setIsDeleting] = useState(false)
-
-    useEffect(() => {
-        const currentText = texts[textIndex]
-
-        const timeout = setTimeout(() => {
-            if (!isDeleting) {
-                if (displayText.length < currentText.length) {
-                    setDisplayText(currentText.substring(0, displayText.length + 1))
-                } else {
-                    setTimeout(() => setIsDeleting(true), 2000)
-                }
-            } else {
-                if (displayText.length > 0) {
-                    setDisplayText(currentText.substring(0, displayText.length - 1))
-                } else {
-                    setIsDeleting(false)
-                    setTextIndex((textIndex + 1) % texts.length)
-                }
-            }
-        }, isDeleting ? 50 : 100)
-
-        return () => clearTimeout(timeout)
-    }, [displayText, isDeleting, textIndex])
-
     return (
         <section className="hero" id="home">
-            <div className="hero-bg">
-                <div className="hero-gradient"></div>
-                <div className="hero-pattern"></div>
-            </div>
-
             <div className="container">
                 <div className="hero-content">
                     <div className="hero-text">
-                        <span className="hero-greeting">👋 Hello, I'm</span>
+                        <p className="hero-hello">Hi, I am</p>
                         <h1 className="hero-name">
-                            Pulindu <span className="gradient-text">Vidmal</span>
+                            Pulindu Vidmal
                         </h1>
-                        <p className="hero-title">
-                            <span className="typing-text">{displayText}</span>
-                            <span className="typing-cursor">|</span>
+                        <p className="hero-title">Prospective PhD Student</p>
+                        <p className="hero-description">
+                            I am an R&D Engineer at Yaala Labs. I received my bachelor's degree in Electronic and
+                            Telecommunication Engineering from the University of Moratuwa, Sri Lanka, with
+                            First Class Honours in 2026, and was a research assistant intern at the Singapore
+                            University of Technology and Design (SUTD).
                         </p>
                         <p className="hero-description">
-                            Nice to meet you! I'm a final year Electronic and Telecommunication Engineering
-                            undergraduate at University of Moratuwa. Passionate about applying AI and Machine
-                            Learning to solve real-world challenges.
+                            I am interested in multimodal learning, embodied AI and 3D vision.
                         </p>
+                        <p className="hero-description">
+                            If you want to discuss collaboration opportunities, feel free to get in touch. You
+                            can contact me via <a href="mailto:pulinduvidmal552@gmail.com">pulinduvidmal552@gmail.com</a>.
+                        </p>
+                        <div className="hero-interests">
+                            <strong>Research interests</strong>
+                            <ul>
+                                <li>Multimodal learning and vision-language models</li>
+                                <li>Embodied AI and robotic manipulation</li>
+                                <li>3D/4D vision and reconstruction</li>
+                                <li>Robust representation learning from noisy data, including medical AI</li>
+                            </ul>
+                        </div>
                         <div className="hero-buttons">
-                            <a href="#projects" className="btn btn-primary">
+                            <a href="#experience" className="btn btn-primary">
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
                                 </svg>
-                                View Projects
+                                View Research
                             </a>
                             <a href="/CV_Pulindu_Vidmal_.pdf" className="btn btn-secondary" download>
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -65,6 +44,11 @@ function Hero() {
                                 </svg>
                                 Download CV
                             </a>
+                        </div>
+                    </div>
+                    <div className="hero-image">
+                        <div className="hero-avatar">
+                            <img src="/assets/images/avatar.jpg" alt="Pulindu Vidmal" />
                         </div>
                         <div className="hero-socials">
                             <a href="https://github.com/pulinduvidmal" target="_blank" rel="noopener noreferrer" className="social-link" aria-label="GitHub">
@@ -88,11 +72,6 @@ function Hero() {
                                     <path d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z" />
                                 </svg>
                             </a>
-                        </div>
-                    </div>
-                    <div className="hero-image">
-                        <div className="hero-avatar">
-                            <img src="/assets/images/avatar.jpg" alt="Pulindu Vidmal" />
                         </div>
                     </div>
                 </div>

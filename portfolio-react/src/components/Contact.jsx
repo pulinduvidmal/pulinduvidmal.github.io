@@ -52,14 +52,14 @@ function Contact() {
                 <h2 className="section-title">
                     Get In <span className="gradient-text">Touch</span>
                 </h2>
-                <p className="section-subtitle">Let's collaborate on something amazing</p>
+                <p className="section-subtitle">Email or send a message</p>
 
                 <div className="contact-content">
                     <div className="contact-info fade-in">
-                        <h3>Let's work together!</h3>
+                        <h3>Contact me</h3>
                         <p>
-                            I'm always open to discussing new projects, creative ideas,
-                            or opportunities to be part of your visions.
+                            I'm happy to hear from professors and research groups about PhD positions and
+                            research collaborations.
                         </p>
 
                         <div className="contact-details">
@@ -94,7 +94,7 @@ function Contact() {
                                 </div>
                                 <div className="contact-text">
                                     <span>Open For</span>
-                                    <p>Research Collaborations</p>
+                                    <p>PhD Opportunities and Research Collaborations</p>
                                 </div>
                             </div>
                         </div>

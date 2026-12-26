@@ -18,22 +18,22 @@ function Skills() {
         {
             title: "Developer Tools",
             iconColor: "pink",
-            skills: ["Microsoft Azure", "AWS AutoGluon", "Google Colab", "Jupyter Notebook", "PyCharm", "VS Code"]
+            skills: ["Docker", "Git", "Microsoft Azure", "AWS", "Linux"]
         },
         {
             title: "Hardware & Platforms",
             iconColor: "blue",
-            skills: ["Arduino", "Raspberry Pi", "Jetson AGX Orin", "Linux", "Git", "Docker"]
+            skills: ["Arduino", "Raspberry Pi", "Jetson AGX Orin"]
         },
         {
             title: "Software & Design",
             iconColor: "pink",
-            skills: ["Gazebo", "RViz", "SolidWorks", "Altium Designer", "MS Office", "Photoshop"]
+            skills: ["SolidWorks", "Altium Designer"]
         },
         {
             title: "Mathematics",
             iconColor: "blue",
-            skills: ["Optimization", "Calculus", "Linear Algebra", "Probability & Statistics", "Numerical Methods", "Differential Equations"]
+            skills: ["Optimization", "Calculus", "Linear Algebra", "Probability & Statistics", "Numerical Methods", "Applied Statistics", "Differential Equations"]
         }
     ]
 

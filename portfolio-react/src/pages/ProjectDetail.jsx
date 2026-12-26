@@ -19,25 +19,23 @@ const projectDetails = {
         ]
     },
     'blind-guide': {
-        fullDescription: `The Smart Glasses for Visually Impaired project aims to enhance the independence and safety of individuals with visual impairments through advanced wearable technology. Traditional mobility aids, such as white canes, provide limited tactile feedback. Our solution integrates real-time obstacle detection, GPS-based navigation, and emergency alerts to offer visually impaired users improved spatial awareness and hands-free assistance.`,
+        fullDescription: `A smart glass and cane system that helps blind users navigate indoor environments independently. YOLOv8 detects obstacles, and BLIP and GPT-4 generate contextual scene descriptions that are spoken back to the user.`,
         features: [
             'Real-time object detection using YOLOv8',
             'Scene understanding with BLIP vision-language model',
             'Natural language descriptions via GPT-4',
             'Audio feedback for obstacle avoidance',
-            'GPS-based navigation assistance',
-            'Emergency alert system'
+            'Hazard alerts and environment awareness'
         ],
         award: '🏆 First Runners-up - Sri Lanka Circuits Challenge 2024 (IEEE Sri Lanka ChallengeSphere)'
     },
     'slrc-vision': {
-        fullDescription: `Developed an automated assembly system featuring a Pick and Place Robot Arm for custom H-bridges. This system ensures precise handling of transistors, washers, rivets, and metal rings using advanced vision systems and programmable logic controllers.`,
+        fullDescription: `A computer vision system built for SLRC 2024 that identifies 3D objects and their colors with deep learning and OpenCV, and guides a robotic gripper using visual feedback.`,
         features: [
             'MobileNetV2 object detection with quantization-aware training',
             'Real-time computer vision on Raspberry Pi',
             'PID-controlled robotic gripper for precise manipulation',
-            'Multi-task robot: line following, wall following, shooting, box picking',
-            'Precise measurements using vision systems'
+            '3D object and color identification with OpenCV'
         ],
         award: '🤖 Finalist - Sri Lanka Robotics Challenge (SLRC) 2024'
     },
@@ -62,13 +60,13 @@ const projectDetails = {
         award: '🎯 Top 30 out of 150 teams - IEEE IES Generative AI Challenge 2024'
     },
     'ecm-analysis': {
-        fullDescription: `Final Year Research Project: Research collaboration developing ML pipelines for quantifying Extra-Cellular Matrix from Lightcore fiber probe images. Built magnification-invariant embedding space using Rank-N-Contrast learning to map 10x, 20x, and 25x images to shared feature representations. Developed image synthesis models to generate high-quality microscope-equivalent images from low-resolution fiber probe data.`,
+        fullDescription: `Research at Old Dominion University, supervised by Dr. Dushan Wadduwage, on comparing ECM signatures in microscope and fiber-probe images. A deep learning pipeline quantifies features such as collagen and elastin from noisy, low-resolution in-vivo Lightcore fiber-probe images.`,
         features: [
-            'Custom encoder networks for feature extraction',
-            'Magnification-invariant shared embedding space',
-            'Semi-supervised learning with limited labeled data',
-            'Multi-magnification image analysis',
-            'High-quality 25x image synthesis from fiber probe inputs'
+            'Shared embedding space for fiber-probe and microscope image patches',
+            'Contrastive and regression-based training objectives',
+            'Scoring network with uncertainty estimates to support clinical trust',
+            'Image registration and simulated data for semi-supervised training',
+            'Fiber orientation and structure analysis'
         ],
         badge: '🎓 Final Year Research Project'
     }
@@ -111,7 +109,7 @@ function ProjectDetail() {
                 </div>
 
                 <div className="project-detail-image fade-in">
-                    <img src={`/${project.image}`} alt={project.title} />
+                    {project.image && <img src={`/${project.image}`} alt={project.title} />}
                 </div>
 
                 <div className="project-detail-content fade-in">
@@ -166,12 +164,12 @@ function ProjectDetail() {
                     )}
 
                     <div className="project-links">
-                        <a href={project.github} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                        {project.github && <a href={project.github} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
                                 <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
                             </svg>
                             View on GitHub
-                        </a>
+                        </a>}
                         {project.demo && (
                             <a href={project.demo} target="_blank" rel="noopener noreferrer" className="btn btn-secondary">
                                 View Demo

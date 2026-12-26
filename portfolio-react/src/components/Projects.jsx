@@ -17,7 +17,7 @@ function Projects() {
                     {featuredProjects.map((project) => (
                         <div key={project.id} className="project-card fade-in" data-category={project.category}>
                             <div className="project-image">
-                                <img src={`/${project.image}`} alt={project.title} />
+                                {project.image && <img src={`/${project.image}`} alt={project.title} />}
                                 <div className="project-overlay">
                                     <Link to={`/project/${project.id}`} className="project-link">
                                         View Details
