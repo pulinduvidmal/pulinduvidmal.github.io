@@ -4,19 +4,20 @@ function Hero() {
             <div className="container">
                 <div className="hero-content">
                     <div className="hero-text">
-                        <p className="hero-hello">Hi, I am</p>
                         <h1 className="hero-name">
-                            Pulindu Vidmal
+                            Pulindu <span>Vidmal</span>
                         </h1>
                         <p className="hero-title">Prospective PhD Student</p>
                         <p className="hero-description">
-                            I am an R&D Engineer at Yaala Labs. I received my bachelor's degree in Electronic and
-                            Telecommunication Engineering from the University of Moratuwa, Sri Lanka, with
-                            First Class Honours in 2026, and was a research assistant intern at the Singapore
-                            University of Technology and Design (SUTD).
+                            I am an R&D Engineer at Yaala Labs, contributing to <a href="https://openagentkernel.ai/" target="_blank" rel="noopener noreferrer">Open Agent Kernel</a>.
+                            I received my bachelor's degree in Electronic and Telecommunication Engineering from
+                            the <a href="https://uom.lk/" target="_blank" rel="noopener noreferrer">University of Moratuwa</a>, Sri Lanka,
+                            with <strong>First Class Honours</strong> in 2026, and was a research assistant intern at
+                            the <a href="https://www.sutd.edu.sg/" target="_blank" rel="noopener noreferrer">Singapore University of Technology and Design (SUTD)</a>.
                         </p>
                         <p className="hero-description">
-                            I am interested in multimodal learning, embodied AI and 3D vision.
+                            My research interests converge on <strong>multimodal foundation models</strong> that
+                            understand the <strong>3D/4D world</strong> and help <strong>robots act in it</strong>.
                         </p>
                         <p className="hero-description">
                             If you want to discuss collaboration opportunities, feel free to get in touch. You
@@ -25,10 +26,9 @@ function Hero() {
                         <div className="hero-interests">
                             <strong>Research interests</strong>
                             <ul>
-                                <li>Multimodal learning and vision-language models</li>
-                                <li>Embodied AI and robotic manipulation</li>
-                                <li>3D/4D vision and reconstruction</li>
-                                <li>Robust representation learning from noisy data, including medical AI</li>
+                                <li>Multimodal foundation models and vision-language models</li>
+                                <li>3D/4D scene understanding and reconstruction</li>
+                                <li>Embodied AI and vision-language-action models for robots</li>
                             </ul>
                         </div>
                         <div className="hero-buttons">

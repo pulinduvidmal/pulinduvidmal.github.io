@@ -17,7 +17,7 @@
             "title": "Visiting Instructor",
             "company": "University of Moratuwa",
             "date": "Jan 2026 - Jun 2026",
-            "description": "Supervising Signals and Systems, Electronics, and Telecommunication laboratory practical sessions.",
+            "description": "Supervised Signals and Systems, Electronics, and Telecommunication laboratory practical sessions.",
             "type": "work"
         },
         {
@@ -25,7 +25,7 @@
             "title": "Undergraduate Student Researcher",
             "company": "Old Dominion University",
             "date": "Jun 2025 - Dec 2026",
-            "description": "Supervised by Dr. Dushan Wadduwage. Built a deep learning pipeline to quantify ECM features such as collagen and elastin from noisy, low-resolution in-vivo fiber-probe images, using contrastive and regression objectives with uncertainty estimates.",
+            "description": "Supervised by Prof. Dushan Wadduwage. Developed a deep learning pipeline to quantify collagen in the extracellular matrix (ECM) from noisy, low-resolution fiber-probe images. Fine-tuned a pathology vision-language model (PLIP) with a regression-aware contrastive loss to overcome domain shift, and trained a scoring network on simulated probe images that reached 0.035 mean absolute error on held-out simulated data.",
             "type": "work"
         },
         {
@@ -33,14 +33,14 @@
             "title": "Research Assistant Intern",
             "company": "Singapore University of Technology and Design (SUTD)",
             "date": "Dec 2024 - Jun 2025",
-            "description": "Worked with CGH and NCID on robotics and computer vision. Improved a disinfection robot by implementing better collision avoidance, optimizing path planning using TSP, and refining data structures. Explored and implemented LLM/VLM based manipulation techniques.",
+            "description": "Developed a language-guided 3D semantic mapping pipeline for hospital environments using vision-language models, with a verification layer to reduce false detections, and optimized it for an NVIDIA Jetson AGX Orin. Improved a hospital disinfection robot with CGH and NCID, implementing collision avoidance and TSP-based path planning over 3D surfaces.",
             "type": "work"
         },
         {
             "id": "braingaze",
             "title": "ML and R&D Engineering",
             "company": "Braingaze",
-            "date": "Oct 2024 - Aug 2025",
+            "date": "Oct 2024 - Jul 2025",
             "description": "Developed and implemented machine learning and deep learning based eye-tracking methods to detect eye movements accurately and efficiently.",
             "type": "work"
         }

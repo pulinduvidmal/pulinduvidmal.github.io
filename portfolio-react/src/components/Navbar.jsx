@@ -33,13 +33,16 @@ function Navbar() {
                 </Link>
 
                 <ul className={`nav-menu ${isMobileMenuOpen ? 'active' : ''}`} onClick={() => setIsMobileMenuOpen(false)}>
-                    {[['experience', 'Research'], ['projects', 'Projects'], ['news', 'News'], ['skills', 'Skills'], ['contact', 'Contact']].map(([id, label]) => (
+                    {[['news', 'News'], ['experience', 'Research'], ['projects', 'Projects'], ['skills', 'Skills'], ['contact', 'Contact']].map(([id, label]) => (
                         <li key={id}>
                             {isHome
                                 ? <a href={`#${id}`} className="nav-link">{label}</a>
                                 : <Link to={`/#${id}`} className="nav-link">{label}</Link>}
                         </li>
                     ))}
+                    <li>
+                        <a href="/CV_Pulindu_Vidmal_.pdf" className="nav-link" target="_blank" rel="noopener noreferrer">CV</a>
+                    </li>
                 </ul>
 
                 <div className="nav-actions">

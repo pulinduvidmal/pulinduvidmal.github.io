@@ -14,7 +14,7 @@ function NewsPage() {
 
                 <div className="news-full-grid">
                     {news.map((item, index) => (
-                        <article key={index} className="news-full-item fade-in">
+                        <article key={index} id={item.id} className="news-full-item fade-in">
                             {item.image && (
                                 <div className="news-full-image">
                                     <img src={`/${item.image}`} alt={item.title} />

@@ -10,9 +10,9 @@ function Home() {
     return (
         <main>
             <Hero />
+            <News />
             <Experience />
             <Projects />
-            <News />
             <Skills />
             <Blog />
             <Contact />
