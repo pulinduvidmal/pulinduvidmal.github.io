@@ -60,13 +60,12 @@ const projectDetails = {
         award: '🎯 Top 30 out of 150 teams - IEEE IES Generative AI Challenge 2024'
     },
     'ecm-analysis': {
-        fullDescription: `Research at Old Dominion University, supervised by Dr. Dushan Wadduwage, on comparing ECM signatures in microscope and fiber-probe images. A deep learning pipeline quantifies features such as collagen and elastin from noisy, low-resolution in-vivo Lightcore fiber-probe images.`,
+        fullDescription: `Research at Old Dominion University, supervised by Prof. Dushan Wadduwage, on comparing extracellular matrix (ECM) signatures in microscope and fiber-probe images. A deep learning pipeline scores collagen orientation from noisy, low-resolution fiber-probe images, where rule-based scoring fails.`,
         features: [
-            'Shared embedding space for fiber-probe and microscope image patches',
-            'Contrastive and regression-based training objectives',
-            'Scoring network with uncertainty estimates to support clinical trust',
-            'Image registration and simulated data for semi-supervised training',
-            'Fiber orientation and structure analysis'
+            'Simulated training images based on the probe\'s optics and noise',
+            'Shared feature space for fiber-probe and microscope images',
+            'Pathology vision-language model (PLIP) fine-tuned with a regression-aware contrastive loss',
+            'Scoring network for collagen orientation'
         ],
         badge: '🎓 Final Year Research Project'
     }

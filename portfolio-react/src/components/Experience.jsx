@@ -1,7 +1,7 @@
 import experienceData from '../data/experience.json'
 
 const { experience, education, leadership, awards } = experienceData
-const research = ['odu', 'sutd', 'braingaze']
+const research = ['sutd', 'odu', 'braingaze']
 
 const groups = [
     ['Research Experience', research.map(id => experience.find(e => e.id === id))],
@@ -31,7 +31,15 @@ function Experience() {
                                     <span className="cv-date">{entry.date}</span>
                                 </div>
                                 <p className="cv-org">{entry.company}</p>
-                                <p><Description {...entry} /></p>
+                                {entry.supervisor && <p className="cv-supervisor">{entry.supervisor}</p>}
+                                {entry.description && <p><Description {...entry} /></p>}
+                                {entry.highlights && (
+                                    <ul className="cv-highlights">
+                                        {entry.highlights.map(({ label, text }) => (
+                                            <li key={label}><strong>{label}:</strong> {text}</li>
+                                        ))}
+                                    </ul>
+                                )}
                             </article>
                         ))}
                     </div>

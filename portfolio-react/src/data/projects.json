@@ -7,22 +7,22 @@
                 "ai",
                 "research"
             ],
-            "description": "Deep learning pipeline for quantifying ECM features such as collagen and elastin from in-vivo fiber-probe images.",
+            "description": "Deep learning pipeline that scores collagen orientation from noisy, low-resolution fiber-probe images.",
             "longDescription": "Research with Old Dominion University on the quantitative comparison of ECM signatures in microscope and fiber-probe images.",
             "image": "assets/images/projects/ecm-analysis.png",
             "github": "https://github.com/pulinduvidmal",
             "demo": "",
             "tech": [
                 "PyTorch",
+                "PLIP",
+                "Vision-Language Models",
                 "Contrastive Learning",
-                "Rank-N-Contrast",
-                "Semi-Supervised Learning",
-                "Uncertainty Estimation"
+                "Domain Adaptation"
             ],
             "contributions": [
-                "Designed an encoder that maps fiber-probe and microscope patches into a shared embedding space to overcome domain shift",
-                "Trained a scoring network with uncertainty estimates using contrastive and regression objectives",
-                "Curated the training dataset by registering images from both systems and simulating data for semi-supervised training"
+                "Modelled the probe's optics and noise to simulate training images, since paired microscope images are hard to get",
+                "Fine-tuned a pathology vision-language model (PLIP) with a regression-aware contrastive loss to map microscope and probe images into one shared feature space",
+                "Trained a network to score collagen orientation from the shared features, reaching 0.035 mean absolute error on held-out simulated probe images, close to microscope images (0.036)"
             ],
             "featured": true
         },

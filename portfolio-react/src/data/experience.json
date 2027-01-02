@@ -25,7 +25,21 @@
             "title": "Undergraduate Student Researcher",
             "company": "Old Dominion University",
             "date": "Jun 2025 - Dec 2026",
-            "description": "Supervised by Prof. Dushan Wadduwage. Developed a deep learning pipeline to quantify collagen in the extracellular matrix (ECM) from noisy, low-resolution fiber-probe images. Fine-tuned a pathology vision-language model (PLIP) with a regression-aware contrastive loss to overcome domain shift, and trained a scoring network on simulated probe images that reached 0.035 mean absolute error on held-out simulated data.",
+            "supervisor": "Supervisor: Prof. Dushan Wadduwage",
+            "highlights": [
+                {
+                    "label": "Learning without paired data",
+                    "text": "Fiber-probe images are noisy and low resolution, and paired microscope images are hard to get. Modelled the probe's optics and noise to simulate training images."
+                },
+                {
+                    "label": "Domain adaptation with a vision-language model",
+                    "text": "Microscope and probe images look very different (domain shift). Fine-tuned a pathology vision-language model (PLIP) with a regression-aware contrastive loss to map both into one shared feature space."
+                },
+                {
+                    "label": "Scoring in feature space",
+                    "text": "Rule-based scoring fails on noisy probe images. Trained a network to score collagen orientation from the shared features, reaching 0.035 mean absolute error on held-out simulated probe images, close to microscope images (0.036)."
+                }
+            ],
             "type": "work"
         },
         {
@@ -33,7 +47,25 @@
             "title": "Research Assistant Intern",
             "company": "Singapore University of Technology and Design (SUTD)",
             "date": "Dec 2024 - Jun 2025",
-            "description": "Developed a language-guided 3D semantic mapping pipeline for hospital environments using vision-language models, with a verification layer to reduce false detections, and optimized it for an NVIDIA Jetson AGX Orin. Improved a hospital disinfection robot with CGH and NCID, implementing collision avoidance and TSP-based path planning over 3D surfaces.",
+            "supervisor": "Supervisors: Prof. U-Xuan Tan, Dr. Xueyan Oh",
+            "highlights": [
+                {
+                    "label": "Language-guided 3D semantic mapping",
+                    "text": "Geometric maps show a robot where surfaces are, but not what they are. Developed a pipeline that uses vision-language models to add object meaning to 3D hospital maps, so they can be searched with language."
+                },
+                {
+                    "label": "Reliable perception",
+                    "text": "Vision-language models can give confident but false detections, which corrupt the map. Designed a verification layer that checks detections and reduces false positives."
+                },
+                {
+                    "label": "On-device deployment",
+                    "text": "Large vision-language models are slow on robot hardware. Optimized the pipeline for an NVIDIA Jetson AGX Orin, balancing accuracy and inference time."
+                },
+                {
+                    "label": "Hospital disinfection robot",
+                    "text": "Implemented collision avoidance and TSP-based path planning over 3D surfaces for an xArm6 mobile manipulator, with CGH and NCID."
+                }
+            ],
             "type": "work"
         },
         {
@@ -41,7 +73,21 @@
             "title": "ML and R&D Engineering",
             "company": "Braingaze",
             "date": "Oct 2024 - Jul 2025",
-            "description": "Developed and implemented machine learning and deep learning based eye-tracking methods to detect eye movements accurately and efficiently.",
+            "supervisor": "Supervisor: Prof. Hans Supèr",
+            "highlights": [
+                {
+                    "label": "Video and signal denoising",
+                    "text": "Noise in eye-tracking data can hide small, fast eye movements. Developed denoising pipelines using encoder–decoder networks, FastDVDnet for video frames, and temporal convolutional networks (TCN) for time-series signals."
+                },
+                {
+                    "label": "Temporal modelling",
+                    "text": "A single noisy frame is often unreliable. Used neighbouring frames and time steps to reduce noise while aiming to preserve real eye movements."
+                },
+                {
+                    "label": "Eye movement detection",
+                    "text": "Developed deep learning methods for accurate and efficient detection."
+                }
+            ],
             "type": "work"
         }
     ],
@@ -68,7 +114,7 @@
             "institution": "Coursera",
             "date": "2020 - Present",
             "description": "Completed various specializations and courses.",
-            "courses": "Machine Learning Specialization, Deep Learning Specialization, Mathematics for ML and Data Science, TensorFlow, Cybersecurity, MATLAB"
+            "courses": "Machine Learning Specialization, Deep Learning Specialization, Mathematics for ML and Data Science, TensorFlow, MATLAB"
         }
     ],
     "leadership": [
