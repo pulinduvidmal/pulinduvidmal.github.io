@@ -9,15 +9,16 @@ function Hero() {
                         </h1>
                         <p className="hero-title">Prospective PhD Student</p>
                         <p className="hero-description">
-                            I am an R&D Engineer at Yaala Labs, contributing to <a href="https://openagentkernel.ai/" target="_blank" rel="noopener noreferrer">Open Agent Kernel</a>.
-                            I received my bachelor's degree in Electronic and Telecommunication Engineering from
-                            the <a href="https://uom.lk/" target="_blank" rel="noopener noreferrer">University of Moratuwa</a>, Sri Lanka,
-                            with <strong>First Class Honours</strong> in 2026, and was a research assistant intern at
-                            the <a href="https://www.sutd.edu.sg/" target="_blank" rel="noopener noreferrer">Singapore University of Technology and Design (SUTD)</a>.
+                            My research interests are in <strong>3D vision</strong>, <strong>robot scene
+                            understanding</strong> and <strong>medical AI</strong>.
                         </p>
                         <p className="hero-description">
-                            My research interests converge on <strong>multimodal foundation models</strong> that
-                            understand the <strong>3D/4D world</strong> and help <strong>robots act in it</strong>.
+                            I have worked on language-guided 3D semantic mapping for hospital robots at
+                            the <a href="https://www.sutd.edu.sg/" target="_blank" rel="noopener noreferrer">Singapore University of Technology and Design (SUTD)</a>,
+                            and on vision-language models for fiber-probe tissue imaging with Old Dominion University.
+                            I received my bachelor's degree in Electronic and Telecommunication Engineering from
+                            the <a href="https://uom.lk/" target="_blank" rel="noopener noreferrer">University of Moratuwa</a>, Sri Lanka,
+                            with <strong>First Class Honours</strong> in 2026.
                         </p>
                         <p className="hero-description">
                             If you want to discuss collaboration opportunities, feel free to get in touch. You
@@ -26,9 +27,9 @@ function Hero() {
                         <div className="hero-interests">
                             <strong>Research interests</strong>
                             <ul>
-                                <li>Multimodal foundation models and vision-language models</li>
-                                <li>3D/4D scene understanding and reconstruction</li>
-                                <li>Embodied AI and vision-language-action models for robots</li>
+                                <li>3D vision: scene understanding and semantic mapping</li>
+                                <li>Robotics: perception and language-guided scene understanding</li>
+                                <li>Medical AI: learning from noisy and limited imaging data</li>
                             </ul>
                         </div>
                         <div className="hero-buttons">
