@@ -57,10 +57,6 @@ function Contact() {
                 <div className="contact-content">
                     <div className="contact-info fade-in">
                         <h3>Contact me</h3>
-                        <p>
-                            I'm happy to hear from professors and research groups about PhD positions and
-                            research collaborations.
-                        </p>
 
                         <div className="contact-details">
                             <div className="contact-item">
@@ -94,7 +90,7 @@ function Contact() {
                                 </div>
                                 <div className="contact-text">
                                     <span>Open For</span>
-                                    <p>PhD Opportunities and Research Collaborations</p>
+                                    <p>Research Collaborations</p>
                                 </div>
                             </div>
                         </div>
