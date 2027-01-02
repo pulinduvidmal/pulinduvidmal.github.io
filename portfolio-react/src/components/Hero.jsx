@@ -4,34 +4,22 @@ function Hero() {
             <div className="container">
                 <div className="hero-content">
                     <div className="hero-text">
-                        <h1 className="hero-name">
-                            Pulindu <span>Vidmal</span>
-                        </h1>
-                        <p className="hero-title">Prospective PhD Student</p>
+                        <p className="hero-greeting">Hi, I'm</p>
+                        <h1 className="hero-name">Pulindu Vidmal</h1>
                         <p className="hero-description">
-                            My research interests are in <strong>3D vision</strong>, <strong>robot scene
-                            understanding</strong> and <strong>medical AI</strong>.
+                            I am a prospective PhD student. I received my bachelor's degree in Electronic and
+                            Telecommunication Engineering from the <a href="https://uom.lk/" target="_blank" rel="noopener noreferrer">University of Moratuwa, Sri Lanka</a> in
+                            2026, with First Class Honours, a Minor in Mathematics and a GPA of 3.84/4.00.
                         </p>
                         <p className="hero-description">
-                            I have worked on language-guided 3D semantic mapping for hospital robots at
-                            the <a href="https://www.sutd.edu.sg/" target="_blank" rel="noopener noreferrer">Singapore University of Technology and Design (SUTD)</a>,
-                            and on vision-language models for fiber-probe tissue imaging with Old Dominion University.
-                            I received my bachelor's degree in Electronic and Telecommunication Engineering from
-                            the <a href="https://uom.lk/" target="_blank" rel="noopener noreferrer">University of Moratuwa</a>, Sri Lanka,
-                            with <strong>First Class Honours</strong> in 2026.
+                            My research focuses on 3D vision, robot scene understanding and medical AI.
                         </p>
                         <p className="hero-description">
                             If you want to discuss collaboration opportunities, feel free to get in touch. You
                             can contact me via <a href="mailto:pulinduvidmal552@gmail.com">pulinduvidmal552@gmail.com</a>.
                         </p>
-                        <div className="hero-interests">
-                            <strong>Research interests</strong>
-                            <ul>
-                                <li>3D vision: scene understanding and semantic mapping</li>
-                                <li>Robotics: perception and language-guided scene understanding</li>
-                                <li>Medical AI: learning from noisy and limited imaging data</li>
-                            </ul>
-                        </div>
+                        <h2 className="hero-interests-title">Research Interests:</h2>
+                        <p className="hero-description">Reliable Vision-Language Models, 3D/4D Scene Reconstruction and Memory, Embodied AI in Human-Centred Environments</p>
                         <div className="hero-buttons">
                             <a href="#experience" className="btn btn-primary">
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -74,6 +62,7 @@ function Hero() {
                                 </svg>
                             </a>
                         </div>
+                        <p className="hero-location">Sri Lanka</p>
                     </div>
                 </div>
             </div>

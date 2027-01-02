@@ -2,110 +2,365 @@
     "news": [
         {
             "id": "graduation",
-            "title": "Graduated with First Class Honours",
-            "summary": "B.Sc. Engineering (Hons.) in Electronic and Telecommunication Engineering from the University of Moratuwa, with a Minor in Mathematics.",
-            "description": "B.Sc. Engineering (Hons.) in Electronic and Telecommunication Engineering from the University of Moratuwa, with a Minor in Mathematics.",
+            "title": "Graduated with First Class Honours from the University of Moratuwa",
             "date": "June 2026",
-            "icon": "🎓",
+            "description": "I graduated with First Class Honours in B.Sc. Engineering (Hons.) in Electronic and Telecommunication Engineering from the University of Moratuwa, with a Minor in Mathematics and a GPA of 3.84/4.00.",
+            "image": "",
+            "sections": [
+                {
+                    "heading": "Academics",
+                    "items": [
+                        {
+                            "label": "Coursework",
+                            "text": "Pattern Recognition, Machine Vision, Signal Processing, Robotics, Embedded Systems and Applications, and IoT."
+                        },
+                        {
+                            "label": "Dean's List",
+                            "text": "Semesters 1, 4, 5, 6, 7 and 8."
+                        },
+                        {
+                            "label": "Scholarships",
+                            "text": "Mahapola Higher Education (Merit) and Jinnah Scholarship, 2022, for performance in the G.C.E. A/L examination."
+                        }
+                    ]
+                },
+                {
+                    "heading": "Research during my degree",
+                    "items": [
+                        {
+                            "label": "Old Dominion University",
+                            "text": "Collagen scoring from fiber-probe images.",
+                            "to": "/project/ecm-analysis"
+                        },
+                        {
+                            "label": "SUTD, Singapore",
+                            "text": "Language-guided 3D semantic mapping and a hospital disinfection robot.",
+                            "to": "/news/sutd-intern-end"
+                        },
+                        {
+                            "label": "Braingaze",
+                            "text": "Denoising and eye movement detection for eye tracking.",
+                            "to": "/news/braingaze-end"
+                        }
+                    ]
+                },
+                {
+                    "heading": "Leadership and volunteering",
+                    "items": [
+                        {
+                            "label": "Head of Technical Operations, SLRC Branch (2024 – 2026)",
+                            "text": "Coordinated technical systems for one of Sri Lanka's premier robotics competitions, led hardware and software integration across multiple tracks, and supported 50+ teams with guidance and troubleshooting."
+                        },
+                        {
+                            "label": "Assistant Secretary, IEEE Signal Processing Society (2023 – 2026)",
+                            "text": "Managed communications and meeting logistics, and coordinated events and technical sessions for 100+ members."
+                        },
+                        {
+                            "label": "Assistant Director of Public Relations, IEEE Industrial Electronics Society (2023 – 2026)",
+                            "text": "Handled social media and public outreach campaigns."
+                        },
+                        {
+                            "label": "Technical Coordinator and Volunteer Teacher, Sasnaka Sansanda (2022 – 2026)",
+                            "text": "Developed and maintained the online learning platform, and taught mathematics to underprivileged students in rural areas."
+                        }
+                    ]
+                },
+                {
+                    "heading": "Competitions and awards",
+                    "items": [
+                        {
+                            "label": "First Runner-Up, IEEE Circuit Challenge 2024",
+                            "text": "Smart glass for blind users, with object detection and audio feedback.",
+                            "to": "/news/circuits-runnerup"
+                        },
+                        {
+                            "label": "Top 30 of 150 teams, IEEE IES Generative AI Challenge 2024",
+                            "text": "Criminal face sketch generator.",
+                            "to": "/news/ieee-genai"
+                        },
+                        {
+                            "label": "Finalist, Sri Lanka Robotics Challenge 2024",
+                            "text": "Vision-based robot, in the university category.",
+                            "to": "/news/slrc-finalist"
+                        },
+                        {
+                            "label": "Finalist, IEEE ComSoc ComFix 2024",
+                            "text": "Bandwidth constraints in underwater acoustic communication.",
+                            "to": "/news/comfix-finalist"
+                        },
+                        {
+                            "label": "Finalist, Spark Challenge 2024",
+                            "text": "Traffic light timing that adjusts to traffic conditions.",
+                            "to": "/news/spark-finalist"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "uom-instructor",
+            "title": "Joined the University of Moratuwa as a Visiting Instructor",
+            "date": "January 2026",
+            "description": "I worked part-time as a Visiting Instructor at the University of Moratuwa until June 2026, supervising laboratory practical sessions in Signals and Systems, Electronics, and Telecommunication.",
             "image": ""
         },
         {
             "id": "yaala-start",
             "title": "Joined Yaala Labs",
-            "summary": "Started in Software and R&D Engineering, contributing to Open Agent Kernel (OAK), an open-source runtime for AI agents.",
-            "description": "Started in Software and R&D Engineering, contributing to Open Agent Kernel (OAK), an open-source runtime for AI agents.",
             "date": "October 2025",
-            "icon": "💼",
-            "image": ""
+            "description": "I joined Yaala Labs in Software and R&D Engineering.",
+            "image": "",
+            "sections": [
+                {
+                    "heading": "What I work on",
+                    "text": "I contribute to Open Agent Kernel (OAK), an open-source, framework-agnostic runtime and adapter layer for building and running AI agents across multiple frameworks."
+                },
+                {
+                    "heading": "Read more",
+                    "items": [
+                        {
+                            "label": "Open Agent Kernel",
+                            "href": "https://openagentkernel.ai/"
+                        },
+                        {
+                            "label": "My article on teams of voice agents with OAK",
+                            "href": "https://openagentkernel.ai/blog/realtime-agent-team"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "braingaze-end",
+            "title": "Completed My ML and R&D Engineering Work at Braingaze",
+            "date": "July 2025",
+            "description": "I completed my work at Braingaze, supervised by Prof. Hans Supèr, which began in October 2024. I worked on deep learning methods for eye tracking.",
+            "image": "",
+            "sections": [
+                {
+                    "heading": "The problem",
+                    "text": "Noise in eye-tracking data can hide small, fast eye movements, and a single noisy frame is often unreliable."
+                },
+                {
+                    "heading": "What I did",
+                    "items": [
+                        {
+                            "label": "Video denoising",
+                            "text": "Developed pipelines using encoder–decoder networks and FastDVDnet for video frames."
+                        },
+                        {
+                            "label": "Signal denoising",
+                            "text": "Used temporal convolutional networks (TCN) for time-series signals."
+                        },
+                        {
+                            "label": "Temporal modelling",
+                            "text": "Used neighbouring frames and time steps to reduce noise while aiming to preserve real eye movements."
+                        },
+                        {
+                            "label": "Eye movement detection",
+                            "text": "Developed deep learning methods for accurate and efficient detection."
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "sutd-intern-end",
-            "title": "Successfully concluded Internship at SUTD",
-            "summary": "Completed my Research Assistant internship at the Singapore University of Technology and Design.",
-            "description": "Completed my Research Assistant internship at the Singapore University of Technology and Design.",
+            "title": "Completed My Research Internship at SUTD, Singapore",
             "date": "July 5, 2025",
-            "icon": "🎓",
-            "image": ""
+            "description": "I completed my full-time, onsite internship as a Research Assistant at the Singapore University of Technology and Design (SUTD), supervised by Prof. U-Xuan Tan and Dr. Xueyan Oh.",
+            "image": "assets/images/news/sutd.jpg",
+            "sections": [
+                {
+                    "heading": "What I did",
+                    "items": [
+                        {
+                            "label": "Language-guided 3D semantic mapping",
+                            "text": "Developed a pipeline that uses vision-language models to add object meaning to 3D hospital maps, so they can be searched with language."
+                        },
+                        {
+                            "label": "Reliable perception",
+                            "text": "Designed a verification layer that checks detections and reduces false positives, which would otherwise corrupt the map."
+                        },
+                        {
+                            "label": "On-device deployment",
+                            "text": "Optimized the pipeline for an NVIDIA Jetson AGX Orin, balancing accuracy and inference time."
+                        },
+                        {
+                            "label": "Hospital disinfection robot",
+                            "text": "Implemented collision avoidance and TSP-based path planning over 3D surfaces for an xArm6 mobile manipulator, with CGH and NCID."
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "sutd-intern",
             "title": "Started Working as Research Assistant Intern at SUTD",
-            "summary": "Working under Prof. U-Xuan TAN on robotics and computer vision projects.",
-            "description": "Joined Singapore University of Technology and Design as a Research Assistant Intern, working on cutting-edge robotics and computer vision projects in collaboration with CGH and NCID. Focus areas include disinfection robot improvements, LLM/VLM-based manipulation, and reinforcement learning for path planning.",
             "date": "Dec 5, 2024",
-            "icon": "🎓",
-            "image": "assets/images/news/sutd.jpg"
+            "description": "Joined Singapore University of Technology and Design as a Research Assistant Intern, working on cutting-edge robotics and computer vision projects in collaboration with CGH and NCID. Focus areas include disinfection robot improvements, LLM/VLM-based manipulation, and reinforcement learning for path planning.",
+            "image": "",
+            "sections": [
+                {
+                    "heading": "Read more",
+                    "items": [
+                        {
+                            "label": "What I worked on at SUTD",
+                            "to": "/news/sutd-intern-end"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "spark-finalist",
             "title": "Got Selected as a Finalist in SPARK Challenge 2024",
-            "summary": "Developing a solution for traffic light synchronization using computer vision.",
-            "description": "Developing an innovative solution for traffic light synchronization near junctions, enabling automatic adjustment of timing based on traffic conditions using computer vision and deep learning. This project aims to reduce traffic congestion and improve road safety.",
             "date": "Nov 5, 2024",
-            "icon": "🚀",
+            "description": "Developing an innovative solution for traffic light synchronization near junctions, enabling automatic adjustment of timing based on traffic conditions using computer vision and deep learning. This project aims to reduce traffic congestion and improve road safety.",
             "image": ""
         },
         {
             "id": "circuits-runnerup",
             "title": "First Runners-up 🏆 in Sri Lanka Circuits Challenge 2024",
-            "summary": "Developed a Smart Glass system for visually impaired individuals.",
-            "description": "Won First Runners-up in the Sri Lanka Circuits Challenge 2024, an open-ended electronic product design competition organized by IEEE Sri Lanka ChallengeSphere. Our team developed a Smart Glass system to assist visually impaired individuals by integrating real-time object detection, obstacle avoidance, and audio feedback.",
             "date": "Oct 18, 2024",
-            "icon": "🏆",
-            "image": "assets/images/news/ieee.jpg"
+            "description": "Won First Runners-up in the Sri Lanka Circuits Challenge 2024, an open-ended electronic product design competition organized by IEEE Sri Lanka ChallengeSphere. Our team developed a Smart Glass system to assist visually impaired individuals by integrating real-time object detection, obstacle avoidance, and audio feedback.",
+            "image": "assets/images/news/ieee.jpg",
+            "sections": [
+                {
+                    "heading": "How it works",
+                    "items": [
+                        {
+                            "label": "Obstacle detection",
+                            "text": "YOLOv8 detects obstacles in real time."
+                        },
+                        {
+                            "label": "Scene descriptions",
+                            "text": "BLIP and GPT-4 generate descriptions of the surroundings."
+                        },
+                        {
+                            "label": "Audio feedback",
+                            "text": "Descriptions and hazard alerts are spoken to the user."
+                        }
+                    ]
+                },
+                {
+                    "heading": "Read more",
+                    "items": [
+                        {
+                            "label": "Blind Guide – Smart Glass project page",
+                            "to": "/project/blind-guide"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "braingaze-start",
             "title": "Started Working as ML & R&D Engineer at Braingaze",
-            "summary": "Developing machine learning-based eye-tracking methods.",
-            "description": "Joined Braingaze as a part-time ML & R&D Engineer, developing machine learning-based eye-tracking methods to detect eye movements accurately and efficiently for medical applications.",
             "date": "Oct 5, 2024",
-            "icon": "💼",
-            "image": ""
+            "description": "Joined Braingaze as a part-time ML & R&D Engineer, developing machine learning-based eye-tracking methods to detect eye movements accurately and efficiently for medical applications.",
+            "image": "",
+            "sections": [
+                {
+                    "heading": "Read more",
+                    "items": [
+                        {
+                            "label": "What I worked on at Braingaze",
+                            "to": "/news/braingaze-end"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "slrc-finalist",
             "title": "Got Selected as a Finalist in SLRC 2024",
-            "summary": "Developed a vision-based robotic system for the competition.",
-            "description": "Our team developed a vision-based robotic system for the Sri Lanka Robotics Challenge 2024, where we were selected as finalists. The robot was designed to perform multiple tasks, including line following, wall following, shooting, box picking, and precise measurements.",
             "date": "Mar 31, 2024",
-            "icon": "🤖",
-            "image": "assets/images/news/slrc.jpg"
+            "description": "Our team developed a vision-based robotic system for the Sri Lanka Robotics Challenge 2024, where we were selected as finalists. The robot was designed to perform multiple tasks, including line following, wall following, shooting, box picking, and precise measurements.",
+            "image": "assets/images/news/slrc.jpg",
+            "sections": [
+                {
+                    "heading": "Vision system",
+                    "items": [
+                        {
+                            "label": "Object and color identification",
+                            "text": "Used deep learning and OpenCV to identify 3D objects and their colors."
+                        },
+                        {
+                            "label": "Real-time inference",
+                            "text": "Optimized a MobileNetV2 model with quantization-aware training for a Raspberry Pi."
+                        },
+                        {
+                            "label": "Gripper control",
+                            "text": "Used a PID loop with visual feedback to guide the robotic gripper."
+                        }
+                    ]
+                },
+                {
+                    "heading": "Read more",
+                    "items": [
+                        {
+                            "label": "SLRC Vision System project page",
+                            "to": "/project/slrc-vision"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": "school-workshop",
             "title": "Conducted a School Workshop on Signal Processing",
-            "summary": "Teaching signal processing concepts to students.",
-            "description": "Conducted an educational workshop about signal processing and their applications at Taxila Central College in Horana with IEEE Signal Processing Society. Covered fundamental concepts and practical demonstrations for 150+ participants.",
             "date": "Mar 5, 2024",
-            "icon": "📚",
+            "description": "Conducted an educational workshop about signal processing and their applications at Taxila Central College in Horana with IEEE Signal Processing Society. Covered fundamental concepts and practical demonstrations for 150+ participants.",
             "image": "assets/images/news/outreach.jpg"
-        },
-        {
-            "id": "comfix-finalist",
-            "title": "Got Selected as a Finalist in IEEE ComSoc - ComFix",
-            "summary": "Proposed solution for Bandwidth Constraints in Underwater Acoustic Communication.",
-            "description": "Selected as a finalist in the IEEE ComSoc - ComFix competition. Proposed an innovative solution for bandwidth constraints in underwater acoustic communication.",
-            "date": "2024",
-            "icon": "🌊",
-            "image": ""
         },
         {
             "id": "ieee-genai",
             "title": "Selected for Top 30 in IEEE IES Generative AI Challenge",
-            "summary": "Criminal Face Sketch Generator selected out of 150 international teams.",
-            "description": "Implementation of a Criminal Face Sketch Generator using Generative AI was selected for the Top 30 entries out of 150 international teams in the IEEE IES Generative AI Challenge 2024.",
             "date": "Feb 10, 2024",
-            "icon": "🎯",
+            "description": "Implementation of a Criminal Face Sketch Generator using Generative AI was selected for the Top 30 entries out of 150 international teams in the IEEE IES Generative AI Challenge 2024.",
+            "image": "",
+            "sections": [
+                {
+                    "heading": "How it works",
+                    "items": [
+                        {
+                            "label": "Image generation",
+                            "text": "Stable Diffusion generates faces from text descriptions."
+                        },
+                        {
+                            "label": "Fine-tuning",
+                            "text": "Textual inversion and LoRA adapt the model to the task."
+                        },
+                        {
+                            "label": "Deployment",
+                            "text": "The final model was converted to ONNX to reduce inference latency."
+                        }
+                    ]
+                },
+                {
+                    "heading": "Read more",
+                    "items": [
+                        {
+                            "label": "Criminal Face Generator project page",
+                            "to": "/project/criminal-face"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "comfix-finalist",
+            "title": "Got Selected as a Finalist in IEEE ComSoc - ComFix",
+            "date": "2024",
+            "description": "Selected as a finalist in the IEEE ComSoc - ComFix competition. Proposed an innovative solution for bandwidth constraints in underwater acoustic communication.",
             "image": ""
         },
         {
             "id": "semester1-gpa",
             "title": "Finished Semester 1 with SGPA 4.0",
-            "summary": "Got selected to Electronics and Telecommunications Engineering.",
-            "description": "Achieved a perfect SGPA of 4.0 in Semester 1 at University of Moratuwa and got selected to the Department of Electronic and Telecommunication Engineering based on academic performance.",
             "date": "Feb 18, 2023",
-            "icon": "🎉",
+            "description": "Achieved a perfect SGPA of 4.0 in Semester 1 at University of Moratuwa and got selected to the Department of Electronic and Telecommunication Engineering based on academic performance.",
             "image": ""
         }
     ]

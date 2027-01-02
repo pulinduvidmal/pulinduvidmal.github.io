@@ -12,7 +12,7 @@ function News() {
                     {news.map((item) => (
                         <li key={item.id}>
                             <span className="news-list-date">{item.date}</span>
-                            <Link to={`/news#${item.id}`}>{item.title}</Link>
+                            <Link to={`/news/${item.id}`}>{item.title}</Link>
                         </li>
                     ))}
                 </ul>
